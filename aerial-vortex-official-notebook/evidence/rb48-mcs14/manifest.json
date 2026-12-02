@@ -1,0 +1,39 @@
+{
+  "profile": {
+    "RB": 48,
+    "MCS": 14,
+    "QM": 4,
+    "RATE10": 5530,
+    "FILTER_IN": 8,
+    "BG": 1,
+    "F": 576,
+    "CARRIER": 3276,
+    "NS": 14,
+    "NR": 2,
+    "NP": 288,
+    "A": 13576,
+    "B": 13600,
+    "TBCRC": 24,
+    "CB": 2,
+    "DATA": 6800,
+    "KP": 6824,
+    "K": 7040,
+    "Z": 320,
+    "W": 10,
+    "KB": 22,
+    "M": 46,
+    "N": 68,
+    "NNZ": 316,
+    "G": 25344,
+    "RE": 6336
+  },
+  "graph_sha256": "48a159991a51986fb63f7f924869aea48479906315374d3c78e5ecf2ed845711",
+  "gold_sha256": [
+    "5489f7af568ddcd94b13f35e332aad62710eaa48458c4eb4b8fc22830dc65d62",
+    "9c5c3cec341b2ecc93521c71adef04c2e31c1d062632344127cd534600f1d1a0"
+  ],
+  "qam_sha256": "f177af23f2b14362529bde241065e52a11c9cf38913879eba0077fb310f07484",
+  "filter_sha256": "6eaccda3ffa94a856adcfdb09c81a5d5de948314d1806bedeffd31ee1c71c387",
+  "reference": "Independent multicodeblock GF(2) elimination and full syndrome, CRC16/24A/24B, Gold recurrence, and Gray constellation",
+  "tdl_sha256": "7cca87da4bc030032ad59bc96d23c472b73aac8bca91e43109e5ee40805499da"
+}

@@ -1,0 +1,25 @@
+{
+  "cases": [
+    "bench-seed20261022",
+    "bench-seed42",
+    "bench-seed0",
+    "zero",
+    "impulse",
+    "alternating-extrema",
+    "wide-random",
+    "constant",
+    "ramp"
+  ],
+  "case_count": 9,
+  "fixed_reference": "Original XSAI RVV function oai_rvv_fft2048_packed_i32 compiled and run in QEMU VLEN256; twiddle generated through identical init_rad2 formula.",
+  "float_reference": "NumPy complex128 FFT and IFFT; unnormalized cuFFTDx direction or explicit mathematical scaling; no Nvidia runtime",
+  "source_sha256": {
+    "$WORK_ROOT/xsai-channel-rvv-publish-20261106/vendor/openairinterface5g/openair1/PHY/TOOLS/oai_dfts_rvv.h": "f1488fa6f207716e58dc97649add7d5ce98c579a6659f08b47bfbed352216ac5",
+    "$WORK_ROOT/xsai-channel-rvv-publish-20261106/vendor/openairinterface5g/openair1/PHY/TOOLS/oai_dfts.c": "8e9ea0a262ada2723a1807783eeb692421cb4602a9b0b4d7fbab64ebb7323e16",
+    "$WORK_ROOT/xsai-module-benchmark/src/bench.c": "c23391da42fbe86f93b5be3fd71131052da710a36ed59f896cd527dee1739e19",
+    "$WORK_ROOT/xsai-module-benchmark/src/parallel_fft.c": "16f6bedcd7ef7ef1f2c0c99b4608a508adb6c6a48e7f7f4cee96b7ae0d1bcb59",
+    "$HOME/aerial-cuda-accelerated-ran/cuPHY/src/cuphy/prach_receiver/prach_receiver.cu": "00fccf8340f55f6e0472e010f30221f21e5403413f8f046d4a4c92c174cc4b37",
+    "$HOME/aerial-cuda-accelerated-ran/cuPHY/src/cuphy/channel_eq/channel_eq.cu": "f5ced6b824474ebfc1a3a1bffe5303697a387711f5e2dc2f39c810b8d8116522",
+    "$HOME/aerial-cuda-accelerated-ran/cuPHY/src/cuphy/channel_eq/dft_s_ofdm_bluestein_workspace.hpp": "90cedbb9c1d1f30745d8b169f4b63c9aaac2e145c68207b86ffda9aecf8ce6a8"
+  }
+}

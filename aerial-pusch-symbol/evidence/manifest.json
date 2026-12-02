@@ -1,0 +1,25 @@
+{
+  "vector": "$WORK_ROOT/aerial-symbol-20261108/results/evidence/random-50rb.h5",
+  "sha256": "25ce010a16c46b37f01364cf2211eb87c4b4d108d3ca76a638d73372769f2b78",
+  "lut_sha256": [
+    "5489f7af568ddcd94b13f35e332aad62710eaa48458c4eb4b8fc22830dc65d62",
+    "9c5c3cec341b2ecc93521c71adef04c2e31c1d062632344127cd534600f1d1a0"
+  ],
+  "rb": 50,
+  "carrier_rb": 106,
+  "symbols": 13,
+  "dmrs": [
+    0,
+    5,
+    10
+  ],
+  "cdm": 1,
+  "rx": 1,
+  "layers": 1,
+  "qam": 16,
+  "mcs": 14,
+  "cinit": 40435753,
+  "re": 6900,
+  "llr": 27600,
+  "reference": "independent scalar FP64 ZF solution, FP16 rounding, original sign reference, independent Gold recurrence"
+}

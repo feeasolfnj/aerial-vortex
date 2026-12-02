@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "backend": "rtlsim",
+  "hardware": {
+    "cores": 2,
+    "warps": 4,
+    "threads": 32
+  },
+  "oai": [
+    {
+      "name": "benchmark50-seed20261022",
+      "seed": 20261022,
+      "config": {
+        "start_rb": 0,
+        "rb": 50,
+        "start_sym": 0,
+        "num_sym": 13,
+        "dmrs_symbol": 0,
+        "first_carrier": 1412,
+        "n0_total": 0,
+        "gain": 1.0
+      },
+      "nrx": 1,
+      "layers": 1,
+      "energies": 14,
+      "global_values": {
+        "channel_power": 2890868,
+        "digital_power_db": 64,
+        "rssi_dbm": -30,
+        "wideband_cqi_db": 127
+      },
+      "per_antenna": {
+        "channel_power": [
+          2890868
+        ],
+        "received_power": [
+          2791900
+        ],
+        "noise_power": [
+          1399
+        ]
+      },
+      "cycles": [
+        [
+          26263,
+          1300,
+          4173,
+          1485
+        ],
+        [
+          26265,
+          1300,
+          4173,
+          1485
+        ],
+        [
+          26265,
+          1300,
+          4173,
+          1485
+        ]
+      ],
+      "total_median_cycles": 33223.0
+    }
+  ],
+  "aerial": [
+    {
+      "name": "50RB-3DMRS-1Rx",
+      "rb": 50,
+      "start_rb": 0,
+      "nrx": 1,
+      "layers": 1,
+      "dmrs": [
+        0,
+        5,
+        10
+      ],
+      "h_snapshots": 3,
+      "early_dmrs": 1,
+      "summary": {
+        "rssi_db": 24.766464233398438,
+        "rssi_early_db": 24.842323303222656,
+        "rsrp_db": -11.004643440246582,
+        "rsrp_early_db": -11.14449691772461,
+        "noise_pre_db": -16.75,
+        "noise_post_db": -13.11668872833252,
+        "sinr_pre_db": 5.745356559753418,
+        "sinr_post_db": 13.11668872833252,
+        "noise_early_db": -12.25,
+        "sinr_early_db": 1.1055030822753906
+      },
+      "max_abs_error_db": 1.6852817950052668e-06,
+      "cycles": [
+        [
+          18494,
+          9260
+        ],
+        [
+          18521,
+          9260
+        ]
+      ],
+      "total_median_cycles": 27767.5
+    }
+  ]
+}

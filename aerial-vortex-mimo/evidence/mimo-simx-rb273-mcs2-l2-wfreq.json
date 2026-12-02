@@ -1,0 +1,159 @@
+{
+  "driver": "simx",
+  "geometry": [
+    2,
+    4,
+    32,
+    128
+  ],
+  "no_cuda": true,
+  "rows": [
+    {
+      "name": "rb273-mcs2-l2",
+      "estimator": "wfreq",
+      "pilot_beta": 1.4142135623730951,
+      "layers": 2,
+      "rx_antennas": 4,
+      "rb": 273,
+      "q": 2,
+      "llr_count": 144144,
+      "reference_sign_errors": 0,
+      "raw_bit_errors": 0,
+      "raw_ber": 0.0,
+      "channel_nmse": 0.0002460349351167679,
+      "errors": {
+        "tx": {
+          "max_abs": 6.009046286293124e-08,
+          "normalized_max": 4.2490374502208864e-08
+        },
+        "rx": {
+          "max_abs": 2.659385743142705e-07,
+          "normalized_max": 1.4664497380066965e-07
+        },
+        "ls": {
+          "max_abs": 2.0934424147705737e-07,
+          "normalized_max": 2.5481680810462664e-07
+        },
+        "est": {
+          "max_abs": 3.0760824882434944e-07,
+          "normalized_max": 3.819019246235298e-07
+        },
+        "cov": {
+          "max_abs": 1.1788094350477507e-09,
+          "normalized_max": 1.1483434073081793e-06
+        },
+        "ri": {
+          "max_abs": 0.0016678958484247217,
+          "normalized_max": 1.2859010903343952e-06
+        },
+        "w": {
+          "max_abs": 6.499340538595685e-07,
+          "normalized_max": 7.452672378779136e-07
+        },
+        "gain": {
+          "max_abs": 3.078161303626814e-08,
+          "normalized_max": 3.0797683553902827e-08
+        },
+        "precision": {
+          "max_abs": 0.001966533833183348,
+          "normalized_max": 1.0266913760541852e-06
+        },
+        "E": {
+          "max_abs": 1.3861311523501868e-09,
+          "normalized_max": 1.5465960205193169e-06
+        },
+        "sym": {
+          "max_abs": 5.95055589528994e-07,
+          "normalized_max": 5.446974003621892e-07
+        },
+        "llr": {
+          "max_abs": 0.004209955546230049,
+          "normalized_max": 1.0323449393287086e-06
+        }
+      },
+      "cycles": {
+        "encoding": {
+          "TB_CB_CRC": 4161745,
+          "LDPC_data_parity": 46124,
+          "LDPC_main_parity": 6643,
+          "LDPC_remaining_parity": 35761,
+          "rate_match_scramble": 425438
+        },
+        "layer_mapping": 323680,
+        "test_channel": 971897,
+        "DMRS_OCC_LS": 41338,
+        "channel_interpolation": 1671301,
+        "noise_covariance": 426232,
+        "covariance_inverse": 21449,
+        "MMSE_coefficients": 979516,
+        "equalization_LLR": 1643421,
+        "decoding": {
+          "descramble": 847541,
+          "rate_recovery": 1039242,
+          "LDPC_decode": 4889685,
+          "TB_CB_CRC": 1572718
+        }
+      },
+      "payload_bytes": 3397,
+      "payload_errors": 0,
+      "crc": 0,
+      "iterations": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "syndrome": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "descrambled_hard_errors": 0,
+      "codeword_exact": true,
+      "profile": {
+        "RB": 273,
+        "MCS": 2,
+        "QM": 2,
+        "RATE10": 1930,
+        "LAYERS": 2,
+        "FILTER_IN": 4,
+        "BG": 2,
+        "F": 3276,
+        "CARRIER": 3276,
+        "NS": 14,
+        "NR": 2,
+        "NP": 1638,
+        "A": 27176,
+        "B": 27200,
+        "TBCRC": 24,
+        "CB": 8,
+        "DATA": 3400,
+        "KP": 3424,
+        "K": 3520,
+        "Z": 352,
+        "W": 11,
+        "KB": 10,
+        "M": 42,
+        "N": 52,
+        "NNZ": 197,
+        "G": 144144,
+        "RE": 72072
+      }
+    }
+  ],
+  "source_sha256": {
+    "$HOME/aerial-cuda-accelerated-ran/cuPHY/src/cuphy/channel_eq/channel_eq.cu": "f5ced6b824474ebfc1a3a1bffe5303697a387711f5e2dc2f39c810b8d8116522",
+    "$HOME/aerial-cuda-accelerated-ran/cuPHY/src/cuphy/ch_est/ch_est.cu": "0cc1cce9e1b88b198f0fb5db6c92f274baa6c40745741d33804c9277ea6eb1b9",
+    "$HOME/aerial-cuda-accelerated-ran/testVectors/cuPhyChEstCoeffs.h5": "6eaccda3ffa94a856adcfdb09c81a5d5de948314d1806bedeffd31ee1c71c387"
+  },
+  "wall_seconds": 59.97177537200001
+}

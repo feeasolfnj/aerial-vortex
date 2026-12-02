@@ -1,0 +1,23 @@
+{
+  "name": "link50-noisy",
+  "z": 352,
+  "bg": 1,
+  "a": 14856,
+  "cb": 2,
+  "k": 7744,
+  "kprime": 7464,
+  "filler": 280,
+  "e": 13800,
+  "g": 27600,
+  "qm": 4,
+  "rv": 0,
+  "llr_scale": 1.0,
+  "max_iterations": 12,
+  "input_hard_errors": 835,
+  "expected_tb_crc": 0,
+  "expected_cb_crc": [
+    0,
+    0
+  ],
+  "note": "Synthetic coded-bit BPSK/AWGN, Es/N0=2.5 dB, deterministic seed 2026112502"
+}

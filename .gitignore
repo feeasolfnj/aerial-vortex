@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.o
+*.elf
+*.vxbin
+*.so
+*.a
+*.log
+build/
+results/
+.venv/
+*.env

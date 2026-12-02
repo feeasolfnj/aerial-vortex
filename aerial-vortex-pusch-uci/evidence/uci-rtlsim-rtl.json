@@ -1,0 +1,121 @@
+{
+  "name": "rtl",
+  "driver": "rtlsim",
+  "geometry": {
+    "cores": 2,
+    "warps": 4,
+    "threads": 32
+  },
+  "rb": 4,
+  "layers": 1,
+  "rx_antennas": 2,
+  "qm": 2,
+  "lengths": {
+    "ack": 12,
+    "reserved": 24,
+    "csi1": 38,
+    "csi2": 0,
+    "sch": 1018
+  },
+  "uci_bits": {
+    "ack": 1,
+    "csi1": 5,
+    "csi2": 0
+  },
+  "uci": {
+    "ack": {
+      "bits": [
+        1
+      ],
+      "status": [
+        0.9998054504394531
+      ],
+      "valid": true,
+      "cycles": {
+        "simplex_decode": 2511,
+        "unpack_bits": 681
+      }
+    },
+    "csi1": {
+      "bits": [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "status": [
+        1600.0
+      ],
+      "valid": true,
+      "cycles": {
+        "RM_rate_recovery": 1498,
+        "RM_correlation": 8028,
+        "RM_decision": 7589,
+        "unpack_bits": 668
+      }
+    }
+  },
+  "punctured": {
+    "sch": 12,
+    "ack": 0,
+    "csi1": 0,
+    "csi2": 0
+  },
+  "placeholder_x": 0,
+  "placeholder_y": 6,
+  "raw_hard_errors": 0,
+  "channel_nmse": 5.741722634411417e-05,
+  "TB": {
+    "bytes": 88,
+    "crc": 0,
+    "payload_errors": 0,
+    "CB": 1,
+    "Z": 72,
+    "BG": 2,
+    "iterations": [
+      2
+    ]
+  },
+  "CSI2_derived": null,
+  "cycles": {
+    "ULSCH_encode": {
+      "TB_CB_CRC": 22602,
+      "LDPC_data_parity": 45507,
+      "LDPC_main_parity": 32930,
+      "LDPC_remaining_parity": 18423,
+      "rate_match": 16519
+    },
+    "ack_encode": {
+      "short_encode": 895
+    },
+    "csi1_encode": {
+      "short_encode": 1208
+    },
+    "csi2_encode": {},
+    "shared_Gold": 4791,
+    "mux_scramble": 30170,
+    "layer_mapping": 3315,
+    "test_channel": 7015,
+    "radio_receive": {
+      "DMRS_OCC_LS": 1275,
+      "channel_interpolation": 15492,
+      "noise_covariance": 7233,
+      "covariance_inverse": 4610,
+      "MMSE_coefficients": 6589,
+      "equalization_LLR": 16931
+    },
+    "ack_demux": 1044,
+    "csi1_demux": 1077,
+    "ULSCH_demux": 3924,
+    "ULSCH_decode": {
+      "rate_recovery": 18026,
+      "LDPC_decode": 640728,
+      "TB_CB_CRC": 27970
+    }
+  },
+  "exact_TX": true,
+  "exact_demux": true,
+  "no_cuda": true,
+  "wall_seconds": 56.702160675000016
+}

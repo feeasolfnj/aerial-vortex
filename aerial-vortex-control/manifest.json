@@ -1,0 +1,8 @@
+{
+  "pucch_f0_source": "$HOME/aerial-cuda-accelerated-ran/cuPHY/src/cuphy/pucch_F0_receiver/pucch_F0_receiver.cu",
+  "sha256": "ac5ec5c359fa3a22070b1de01618a1dc0d27e4f9f10ae6993c573179bd2bf923",
+  "ifft": "positive angle, no normalization",
+  "polar_source": "$HOME/aerial-cuda-accelerated-ran/cuPHY/src/cuphy/comp_cwTreeTypes/comp_cwTreeTypes.cu",
+  "polar_sha256": "a660acb099222e8d1f9df2e48d1d93ec4f7cc927a5aa51667b9ea2ac2156eb4c",
+  "pucch_f1_sha256": "d507c900438c3c41dca1e2e6817dc4ff898dd652a6a35398cfffd4072e40a1a6"
+}

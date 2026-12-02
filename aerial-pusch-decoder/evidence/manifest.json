@@ -1,0 +1,7 @@
+{
+  "table_path": "$HOME/aerial-cuda-accelerated-ran/cuPHY/src/cuphy/error_correction/nrLDPC.cuh",
+  "table_sha256": "48a159991a51986fb63f7f924869aea48479906315374d3c78e5ecf2ed845711",
+  "verified_z224_source": "$WORK_ROOT/aerial-full-encoding-20261104/results/full-z224-seed20261022.h5",
+  "z224_sha256": "916914d525b8291e3ab3b65b0d392805a1b132f7c6d36a5c60b9828fd2ddee40",
+  "z352_reference": "Independent GF(2) elimination and full syndrome; exact Aerial BG1 table; synthetic test vectors"
+}

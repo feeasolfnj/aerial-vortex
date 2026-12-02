@@ -1,0 +1,115 @@
+{
+  "name": "polar-ack",
+  "spec": {
+    "rb": 12,
+    "mcs": 9,
+    "layers": 2,
+    "ack": 18,
+    "csi1": 0,
+    "csi2": 0,
+    "alpha": 3,
+    "beta_ack": 7,
+    "beta_csi1": 12,
+    "beta_csi2": 14,
+    "data_present": true
+  },
+  "lengths": {
+    "ack": 268,
+    "reserved": 0,
+    "csi1": 0,
+    "csi2": 0,
+    "sch": 6068
+  },
+  "geometry": {
+    "rb": 12,
+    "layers": 2,
+    "qm": 2,
+    "nre": 1584,
+    "total_bits": 6336,
+    "data": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "dmrs": [
+      2
+    ]
+  },
+  "base_profile": {
+    "RB": 12,
+    "MCS": 9,
+    "QM": 2,
+    "RATE10": 6790,
+    "LAYERS": 2,
+    "FILTER_IN": 4,
+    "BG": 1,
+    "F": 144,
+    "CARRIER": 3276,
+    "NS": 14,
+    "NR": 2,
+    "NP": 72,
+    "A": 4224,
+    "B": 4248,
+    "TBCRC": 24,
+    "CB": 1,
+    "DATA": 4248,
+    "KP": 4248,
+    "K": 4576,
+    "Z": 208,
+    "W": 7,
+    "KB": 22,
+    "M": 46,
+    "N": 68,
+    "NNZ": 316,
+    "G": 6336,
+    "RE": 3168
+  },
+  "punctured": {
+    "sch": 0,
+    "ack": 0,
+    "csi1": 0,
+    "csi2": 0
+  },
+  "uci_payloads": {
+    "ack": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "csi1": [],
+    "csi2": []
+  },
+  "source_sha256": {
+    "$HOME/aerial-cuda-accelerated-ran/5GModel/nr_matlab/pxsch/rateMatchSeqLenTx.m": "ef679d15beb902235ec4444b0a5a06ffe5c455dd711c8fafc1e30538567dd1f5",
+    "$HOME/aerial-cuda-accelerated-ran/5GModel/nr_matlab/pxsch/compute_uciOnPuschMux_descriptor.m": "0d0d9409f6be59b249e3d9a58b2e914c02ddbeeb7f51ef94fa2ad6439fb288c7",
+    "$HOME/aerial-cuda-accelerated-ran/5GModel/nr_matlab/pxsch/uciUlschMultiplexing.m": "d96d16f9e3461629d80c6d6691990296bc934ceca1cf4ad3e464f3bc2d401cd7",
+    "$HOME/aerial-cuda-accelerated-ran/5GModel/nr_matlab/pxsch/scramble_uci_pusch.m": "e888c849de0f726e2bed9482afb36bfd94ed6b0158384de2bfe32ed01a5ba43e",
+    "$HOME/aerial-cuda-accelerated-ran/5GModel/nr_matlab/pxsch/uciUlschDemuxDescram.m": "f033a0c08a3d612ffa5dd7474cf570860c95331a4fa49211b5d0447a641f926b",
+    "$HOME/aerial-cuda-accelerated-ran/5GModel/nr_matlab/pxsch/uciUlschDemuxDescram_part2.m": "a71b5678ecf1e0e376f77b7f1206c91c4169817292bec6a08ab6cc6cea175d7a",
+    "$HOME/aerial-cuda-accelerated-ran/5GModel/nr_matlab/standalone/standalone_simplex/simplexEncode.m": "ec2eac38c83617694a7b32286a68ab2dff82d82a7a575ebf04a7b7b84fc38209",
+    "$HOME/aerial-cuda-accelerated-ran/cuPHY/src/cuphy/uci_on_pusch/uciOnPusch_csi2Ctrl.cu": "f86f19792ba57ae0b5fb24ce391d52120468b81557549e4f5af90f087a95f920"
+  }
+}

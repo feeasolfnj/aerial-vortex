@@ -1,0 +1,139 @@
+{
+  "name": "long-ack",
+  "driver": "simx",
+  "geometry": {
+    "cores": 2,
+    "warps": 4,
+    "threads": 32
+  },
+  "rb": 12,
+  "layers": 2,
+  "rx_antennas": 4,
+  "qm": 2,
+  "lengths": {
+    "ack": 56,
+    "reserved": 0,
+    "csi1": 140,
+    "csi2": 0,
+    "sch": 6140
+  },
+  "uci_bits": {
+    "ack": 5,
+    "csi1": 14,
+    "csi2": 0
+  },
+  "uci": {
+    "ack": {
+      "bits": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": [
+        1600.0
+      ],
+      "valid": true,
+      "cycles": {
+        "RM_rate_recovery": 1566,
+        "RM_correlation": 8088,
+        "RM_decision": 7647,
+        "unpack_bits": 738
+      }
+    },
+    "csi1": {
+      "bits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "status": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "valid": true,
+      "cycles": {
+        "polar_rate_recovery": 1138,
+        "polar_decode": 2471549
+      }
+    }
+  },
+  "punctured": {
+    "sch": 0,
+    "ack": 0,
+    "csi1": 0,
+    "csi2": 0
+  },
+  "placeholder_x": 0,
+  "placeholder_y": 0,
+  "raw_hard_errors": 0,
+  "channel_nmse": 8.2965379988309e-05,
+  "TB": {
+    "bytes": 528,
+    "crc": 0,
+    "payload_errors": 0,
+    "CB": 1,
+    "Z": 208,
+    "BG": 1,
+    "iterations": [
+      1
+    ]
+  },
+  "CSI2_derived": null,
+  "cycles": {
+    "ULSCH_encode": {
+      "TB_CB_CRC": 83760,
+      "LDPC_data_parity": 96787,
+      "LDPC_main_parity": 33057,
+      "LDPC_remaining_parity": 21210,
+      "rate_match": 18298
+    },
+    "ack_encode": {
+      "short_encode": 1253
+    },
+    "csi1_encode": {
+      "polar_encode": 24134,
+      "polar_rate_match": 1076
+    },
+    "csi2_encode": {},
+    "shared_Gold": 4941,
+    "mux_scramble": 57504,
+    "layer_mapping": 16539,
+    "test_channel": 46940,
+    "radio_receive": {
+      "DMRS_OCC_LS": 2695,
+      "channel_interpolation": 165467,
+      "noise_covariance": 19984,
+      "covariance_inverse": 21449,
+      "MMSE_coefficients": 58712,
+      "equalization_LLR": 72145
+    },
+    "ack_demux": 1162,
+    "csi1_demux": 1318,
+    "ULSCH_demux": 20772,
+    "ULSCH_decode": {
+      "rate_recovery": 81326,
+      "LDPC_decode": 1140480,
+      "TB_CB_CRC": 159990
+    }
+  },
+  "exact_TX": true,
+  "exact_demux": true,
+  "no_cuda": true,
+  "wall_seconds": 6.504745668999988
+}

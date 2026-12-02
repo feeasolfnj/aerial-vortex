@@ -1,0 +1,636 @@
+{
+  "status": "passed",
+  "backend": "simx",
+  "hardware": {
+    "cores": 2,
+    "warps": 4,
+    "threads": 32
+  },
+  "oai": [
+    {
+      "name": "benchmark50-seed20261022",
+      "seed": 20261022,
+      "config": {
+        "start_rb": 0,
+        "rb": 50,
+        "start_sym": 0,
+        "num_sym": 13,
+        "dmrs_symbol": 0,
+        "first_carrier": 1412,
+        "n0_total": 0,
+        "gain": 1.0
+      },
+      "nrx": 1,
+      "layers": 1,
+      "energies": 14,
+      "global_values": {
+        "channel_power": 2890868,
+        "digital_power_db": 64,
+        "rssi_dbm": -30,
+        "wideband_cqi_db": 127
+      },
+      "per_antenna": {
+        "channel_power": [
+          2890868
+        ],
+        "received_power": [
+          2791900
+        ],
+        "noise_power": [
+          1399
+        ]
+      },
+      "cycles": [
+        [
+          26071,
+          1362,
+          4241,
+          1544
+        ],
+        [
+          26071,
+          1362,
+          4241,
+          1544
+        ],
+        [
+          26071,
+          1362,
+          4241,
+          1544
+        ]
+      ],
+      "total_median_cycles": 33218.0
+    },
+    {
+      "name": "benchmark50-seed42",
+      "seed": 42,
+      "config": {
+        "start_rb": 0,
+        "rb": 50,
+        "start_sym": 0,
+        "num_sym": 13,
+        "dmrs_symbol": 0,
+        "first_carrier": 1412,
+        "n0_total": 0,
+        "gain": 1.0
+      },
+      "nrx": 1,
+      "layers": 1,
+      "energies": 14,
+      "global_values": {
+        "channel_power": 2736008,
+        "digital_power_db": 64,
+        "rssi_dbm": -30,
+        "wideband_cqi_db": 127
+      },
+      "per_antenna": {
+        "channel_power": [
+          2736008
+        ],
+        "received_power": [
+          2803705
+        ],
+        "noise_power": [
+          1541
+        ]
+      },
+      "cycles": [
+        [
+          26071,
+          1362,
+          4241,
+          1544
+        ],
+        [
+          26071,
+          1362,
+          4241,
+          1544
+        ],
+        [
+          26071,
+          1362,
+          4241,
+          1544
+        ]
+      ],
+      "total_median_cycles": 33218.0
+    },
+    {
+      "name": "benchmark50-seed0",
+      "seed": 0,
+      "config": {
+        "start_rb": 0,
+        "rb": 50,
+        "start_sym": 0,
+        "num_sym": 13,
+        "dmrs_symbol": 0,
+        "first_carrier": 1412,
+        "n0_total": 0,
+        "gain": 1.0
+      },
+      "nrx": 1,
+      "layers": 1,
+      "energies": 14,
+      "global_values": {
+        "channel_power": 2749285,
+        "digital_power_db": 64,
+        "rssi_dbm": -30,
+        "wideband_cqi_db": 127
+      },
+      "per_antenna": {
+        "channel_power": [
+          2749285
+        ],
+        "received_power": [
+          2793876
+        ],
+        "noise_power": [
+          1498
+        ]
+      },
+      "cycles": [
+        [
+          26071,
+          1362,
+          4241,
+          1544
+        ],
+        [
+          26071,
+          1362,
+          4241,
+          1544
+        ],
+        [
+          26071,
+          1362,
+          4241,
+          1544
+        ]
+      ],
+      "total_median_cycles": 33218.0
+    },
+    {
+      "name": "wrap",
+      "seed": null,
+      "config": {
+        "start_rb": 35,
+        "rb": 50,
+        "start_sym": 0,
+        "num_sym": 13,
+        "dmrs_symbol": 0,
+        "first_carrier": 1412,
+        "n0_total": 170000,
+        "gain": 3.5
+      },
+      "nrx": 2,
+      "layers": 2,
+      "energies": 30,
+      "global_values": {
+        "channel_power": 11336931,
+        "digital_power_db": 70,
+        "rssi_dbm": -26,
+        "wideband_cqi_db": 18
+      },
+      "per_antenna": {
+        "channel_power": [
+          5794700,
+          5542231
+        ],
+        "received_power": [
+          2801553,
+          2804729
+        ],
+        "noise_power": [
+          1531,
+          1554
+        ]
+      },
+      "cycles": [
+        [
+          25997,
+          1912,
+          4324,
+          1925
+        ],
+        [
+          26389,
+          1912,
+          4324,
+          1925
+        ]
+      ],
+      "total_median_cycles": 34354.0
+    },
+    {
+      "name": "small-tail",
+      "seed": null,
+      "config": {
+        "start_rb": 0,
+        "rb": 1,
+        "start_sym": 0,
+        "num_sym": 4,
+        "dmrs_symbol": 0,
+        "first_carrier": 2042,
+        "n0_total": 60000000,
+        "gain": 3.5
+      },
+      "nrx": 1,
+      "layers": 1,
+      "energies": 5,
+      "global_values": {
+        "channel_power": 1797614,
+        "digital_power_db": 62,
+        "rssi_dbm": -34,
+        "wideband_cqi_db": -15
+      },
+      "per_antenna": {
+        "channel_power": [
+          1797614
+        ],
+        "received_power": [
+          2829016
+        ],
+        "noise_power": [
+          1348
+        ]
+      },
+      "cycles": [
+        [
+          2539,
+          1704,
+          2153,
+          1873
+        ],
+        [
+          2538,
+          1704,
+          2153,
+          1873
+        ]
+      ],
+      "total_median_cycles": 8268.5
+    },
+    {
+      "name": "accumulate",
+      "seed": null,
+      "config": {
+        "start_rb": 0,
+        "rb": 106,
+        "start_sym": 0,
+        "num_sym": 13,
+        "dmrs_symbol": 5,
+        "first_carrier": 1412,
+        "n0_total": 900000,
+        "gain": 3.5
+      },
+      "nrx": 4,
+      "layers": 2,
+      "energies": 60,
+      "global_values": {
+        "channel_power": 22546804,
+        "digital_power_db": 72,
+        "rssi_dbm": -24,
+        "wideband_cqi_db": 14
+      },
+      "per_antenna": {
+        "channel_power": [
+          5611742,
+          5594821,
+          5656033,
+          5684208
+        ],
+        "received_power": [
+          2784125,
+          2795102,
+          2788393,
+          2811886
+        ],
+        "noise_power": [
+          2939,
+          2789,
+          2619,
+          3127
+        ]
+      },
+      "cycles": [
+        [
+          93869,
+          2083,
+          5875,
+          2121
+        ],
+        [
+          85127,
+          2083,
+          5875,
+          2121
+        ]
+      ],
+      "total_median_cycles": 99577.0
+    },
+    {
+      "name": "full273",
+      "seed": null,
+      "config": {
+        "start_rb": 0,
+        "rb": 273,
+        "start_sym": 0,
+        "num_sym": 12,
+        "dmrs_symbol": 2,
+        "first_carrier": 410,
+        "n0_total": 12345,
+        "gain": 3.5
+      },
+      "nrx": 2,
+      "layers": 1,
+      "energies": 26,
+      "global_values": {
+        "channel_power": 5613834,
+        "digital_power_db": 67,
+        "rssi_dbm": -32,
+        "wideband_cqi_db": 24
+      },
+      "per_antenna": {
+        "channel_power": [
+          2803030,
+          2810804
+        ],
+        "received_power": [
+          2785893,
+          2798308
+        ],
+        "noise_power": [
+          3083,
+          3021
+        ]
+      },
+      "cycles": [
+        [
+          140528,
+          1496,
+          9412,
+          1924
+        ],
+        [
+          142871,
+          1496,
+          9412,
+          1924
+        ]
+      ],
+      "total_median_cycles": 154531.5
+    },
+    {
+      "name": "zero-channel",
+      "seed": null,
+      "config": {
+        "start_rb": 0,
+        "rb": 50,
+        "start_sym": 0,
+        "num_sym": 13,
+        "dmrs_symbol": 0,
+        "first_carrier": 1412,
+        "n0_total": 12345,
+        "gain": 3.5
+      },
+      "nrx": 1,
+      "layers": 1,
+      "energies": 14,
+      "global_values": {
+        "channel_power": 0,
+        "digital_power_db": 0,
+        "rssi_dbm": -96,
+        "wideband_cqi_db": -128
+      },
+      "per_antenna": {
+        "channel_power": [
+          0
+        ],
+        "received_power": [
+          2772508
+        ],
+        "noise_power": [
+          1446
+        ]
+      },
+      "cycles": [
+        [
+          26083,
+          1369,
+          4241,
+          1285
+        ],
+        [
+          26071,
+          1362,
+          4241,
+          1285
+        ]
+      ],
+      "total_median_cycles": 32968.5
+    },
+    {
+      "name": "wide-accumulation",
+      "seed": null,
+      "config": {
+        "start_rb": 0,
+        "rb": 50,
+        "start_sym": 0,
+        "num_sym": 13,
+        "dmrs_symbol": 0,
+        "first_carrier": 1412,
+        "n0_total": 900000,
+        "gain": 3.5
+      },
+      "nrx": 1,
+      "layers": 1,
+      "energies": 14,
+      "global_values": {
+        "channel_power": 2857891,
+        "digital_power_db": 64,
+        "rssi_dbm": -32,
+        "wideband_cqi_db": 5
+      },
+      "per_antenna": {
+        "channel_power": [
+          2857891
+        ],
+        "received_power": [
+          386570796
+        ],
+        "noise_power": [
+          483862674
+        ]
+      },
+      "cycles": [
+        [
+          26071,
+          1362,
+          25957,
+          1880
+        ],
+        [
+          26071,
+          1362,
+          25957,
+          1880
+        ]
+      ],
+      "total_median_cycles": 55270.0
+    }
+  ],
+  "aerial": [
+    {
+      "name": "50RB-3DMRS-1Rx",
+      "rb": 50,
+      "start_rb": 0,
+      "nrx": 1,
+      "layers": 1,
+      "dmrs": [
+        0,
+        5,
+        10
+      ],
+      "h_snapshots": 3,
+      "early_dmrs": 1,
+      "summary": {
+        "rssi_db": 24.766464233398438,
+        "rssi_early_db": 24.842323303222656,
+        "rsrp_db": -11.004643440246582,
+        "rsrp_early_db": -11.14449691772461,
+        "noise_pre_db": -16.75,
+        "noise_post_db": -13.11668872833252,
+        "sinr_pre_db": 5.745356559753418,
+        "sinr_post_db": 13.11668872833252,
+        "noise_early_db": -12.25,
+        "sinr_early_db": 1.1055030822753906
+      },
+      "max_abs_error_db": 1.6852817950052668e-06,
+      "cycles": [
+        [
+          18473,
+          9401
+        ],
+        [
+          18459,
+          9401
+        ]
+      ],
+      "total_median_cycles": 27867.0
+    },
+    {
+      "name": "273RB-default-2Rx",
+      "rb": 273,
+      "start_rb": 0,
+      "nrx": 2,
+      "layers": 1,
+      "dmrs": [
+        2
+      ],
+      "h_snapshots": 1,
+      "early_dmrs": 1,
+      "summary": {
+        "rssi_db": 35.06092834472656,
+        "rssi_early_db": 35.06092834472656,
+        "rsrp_db": -11.007072448730469,
+        "rsrp_early_db": -11.007072448730469,
+        "noise_pre_db": -16.75,
+        "noise_post_db": -13.024887084960938,
+        "sinr_pre_db": 5.742927551269531,
+        "sinr_post_db": 13.024887084960938,
+        "noise_early_db": -12.25,
+        "sinr_early_db": 1.2429275512695312
+      },
+      "max_abs_error_db": 2.2069165552807135e-06,
+      "cycles": [
+        [
+          32662,
+          9013
+        ],
+        [
+          32696,
+          9013
+        ]
+      ],
+      "total_median_cycles": 41692.0
+    },
+    {
+      "name": "multi-layer-measurement-only",
+      "rb": 51,
+      "start_rb": 12,
+      "nrx": 4,
+      "layers": 2,
+      "dmrs": [
+        1,
+        2,
+        7,
+        11
+      ],
+      "h_snapshots": 3,
+      "early_dmrs": 2,
+      "summary": {
+        "rssi_db": 30.898439407348633,
+        "rssi_early_db": 30.879520416259766,
+        "rsrp_db": -7.969483852386475,
+        "rsrp_early_db": -8.038677215576172,
+        "noise_pre_db": -16.75,
+        "noise_post_db": -12.889692306518555,
+        "sinr_pre_db": 8.780515670776367,
+        "sinr_post_db": 12.889692306518555,
+        "noise_early_db": -12.25,
+        "sinr_early_db": 4.211322784423828
+      },
+      "max_abs_error_db": 1.8822653231609365e-06,
+      "cycles": [
+        [
+          90343,
+          15044
+        ],
+        [
+          90332,
+          15044
+        ]
+      ],
+      "total_median_cycles": 105381.5
+    },
+    {
+      "name": "zero-power",
+      "rb": 4,
+      "start_rb": 9,
+      "nrx": 1,
+      "layers": 1,
+      "dmrs": [
+        0
+      ],
+      "h_snapshots": 1,
+      "early_dmrs": 1,
+      "summary": {
+        "rssi_db": "-inf",
+        "rssi_early_db": "-inf",
+        "rsrp_db": "-inf",
+        "rsrp_early_db": "-inf",
+        "noise_pre_db": -16.75,
+        "noise_post_db": "inf",
+        "sinr_pre_db": "-inf",
+        "sinr_post_db": "-inf",
+        "noise_early_db": -12.25,
+        "sinr_early_db": "-inf"
+      },
+      "max_abs_error_db": 0.0,
+      "cycles": [
+        [
+          6265,
+          5119
+        ],
+        [
+          6265,
+          5119
+        ]
+      ],
+      "total_median_cycles": 11384.0
+    }
+  ]
+}

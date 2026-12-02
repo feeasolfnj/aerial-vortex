@@ -1,0 +1,183 @@
+{
+  "driver": "rtlsim",
+  "coverage": 2,
+  "upstream_lengths": [
+    12,
+    24,
+    36,
+    48,
+    60,
+    72,
+    96,
+    108,
+    120,
+    144,
+    180,
+    192,
+    216,
+    240,
+    288,
+    300,
+    324,
+    360,
+    384,
+    432,
+    480,
+    540,
+    576,
+    600,
+    648,
+    720,
+    768,
+    864,
+    900,
+    960,
+    972,
+    1080,
+    1152,
+    1200,
+    1296,
+    1440,
+    1500,
+    1536,
+    1620,
+    1728,
+    1800,
+    1920,
+    1944,
+    2160,
+    2304,
+    2400,
+    2592,
+    2700,
+    2880,
+    2916,
+    3000,
+    3072,
+    3240
+  ],
+  "results": [
+    {
+      "n": 12,
+      "rb": 1,
+      "inverse": false,
+      "convolution_width": 128,
+      "max_abs": 3.000707850896854e-07,
+      "normalized_max": 1.6001928330825386e-07,
+      "per_transform_normalized_max": 1.6001928330825386e-07,
+      "rms": 1.633547170612291e-07,
+      "cycles": {
+        "chirp_pre": 1165,
+        "chirp_spectrum": {
+          "tile": 6405,
+          "scale": 663
+        },
+        "input_spectrum": {
+          "tile": 6403,
+          "scale": 641
+        },
+        "spectra_product": 814,
+        "convolution": {
+          "tile": 6680,
+          "scale": 649
+        },
+        "chirp_post": 759
+      }
+    },
+    {
+      "n": 12,
+      "rb": 1,
+      "inverse": true,
+      "convolution_width": 128,
+      "max_abs": 3.926487403459149e-07,
+      "normalized_max": 2.0938849479552926e-07,
+      "per_transform_normalized_max": 2.0938849479552926e-07,
+      "rms": 2.213753663409865e-07,
+      "cycles": {
+        "chirp_pre": 1159,
+        "chirp_spectrum": {
+          "tile": 6433,
+          "scale": 649
+        },
+        "input_spectrum": {
+          "tile": 6424,
+          "scale": 641
+        },
+        "spectra_product": 814,
+        "convolution": {
+          "tile": 6645,
+          "scale": 649
+        },
+        "chirp_post": 766
+      }
+    },
+    {
+      "n": 300,
+      "rb": 25,
+      "inverse": false,
+      "convolution_width": 1024,
+      "max_abs": 8.511326329913687e-07,
+      "normalized_max": 2.4848354904094025e-07,
+      "per_transform_normalized_max": 2.4848354904094025e-07,
+      "rms": 2.836578121592089e-07,
+      "cycles": {
+        "chirp_pre": 4722,
+        "chirp_spectrum": {
+          "tile": 20292,
+          "width512": 5263,
+          "width1024": 4132,
+          "scale": 5314
+        },
+        "input_spectrum": {
+          "tile": 20279,
+          "width512": 5263,
+          "width1024": 4132,
+          "scale": 5322
+        },
+        "spectra_product": 6093,
+        "convolution": {
+          "tile": 20776,
+          "width512": 5938,
+          "width1024": 4109,
+          "scale": 5314
+        },
+        "chirp_post": 2377
+      }
+    },
+    {
+      "n": 300,
+      "rb": 25,
+      "inverse": true,
+      "convolution_width": 1024,
+      "max_abs": 9.363704481579083e-07,
+      "normalized_max": 2.733682661861848e-07,
+      "per_transform_normalized_max": 2.733682661861848e-07,
+      "rms": 3.118682055348502e-07,
+      "cycles": {
+        "chirp_pre": 4728,
+        "chirp_spectrum": {
+          "tile": 20282,
+          "width512": 5263,
+          "width1024": 4132,
+          "scale": 5315
+        },
+        "input_spectrum": {
+          "tile": 20282,
+          "width512": 5263,
+          "width1024": 4132,
+          "scale": 5322
+        },
+        "spectra_product": 6093,
+        "convolution": {
+          "tile": 20772,
+          "width512": 5938,
+          "width1024": 4109,
+          "scale": 5315
+        },
+        "chirp_post": 2377
+      }
+    }
+  ],
+  "no_cuda": true,
+  "wall_seconds": 22.406180113000005
+}

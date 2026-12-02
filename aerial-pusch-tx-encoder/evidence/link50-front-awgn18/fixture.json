@@ -1,0 +1,23 @@
+{
+  "name": "link50-front-awgn18",
+  "z": 352,
+  "bg": 1,
+  "a": 14856,
+  "cb": 2,
+  "k": 7744,
+  "kprime": 7464,
+  "filler": 280,
+  "e": 13800,
+  "g": 27600,
+  "qm": 4,
+  "rv": 0,
+  "llr_scale": 0.0625,
+  "max_iterations": 12,
+  "input_hard_errors": 56,
+  "expected_tb_crc": 0,
+  "expected_cb_crc": [
+    0,
+    0
+  ],
+  "note": "Actual Vortex front-end fixture with independent IQ, WFreq4 channel estimate, and estimated noise reference"
+}

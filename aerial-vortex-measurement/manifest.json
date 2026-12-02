@@ -1,0 +1,11 @@
+{
+  "source_hashes": {
+    "$REPO_ROOT/../xsai-channel-rvv-publish-20261106/vendor/openairinterface5g/openair1/PHY/TOOLS/signal_energy.c": "4ed83f2ce74d774e6b5e7fe66fb584503dee39b14ca71400ae04ed67cad5fed3",
+    "$REPO_ROOT/../xsai-channel-rvv-publish-20261106/vendor/openairinterface5g/openair1/PHY/TOOLS/dB_routines.c": "e76dc693b55f8f2a4bed9ce1270245e21fa9eff5210c437aa562b0c1947a476b",
+    "$REPO_ROOT/../xsai-channel-rvv-publish-20261106/vendor/openairinterface5g/openair1/PHY/NR_ESTIMATION/nr_measurements_gNB.c": "74316ca90f95e0f9fb3247221f6091588967d9090d6013880da77b88d8851ee4",
+    "$REPO_ROOT/../xsai-module-benchmark/src/standalone.c": "677866487090cf5e6d62bd5c654ba7c0bcf4816267874a2f341ffd97f3cc0392",
+    "$HOME/aerial-cuda-accelerated-ran/cuPHY/src/cuphy/pusch_rssi/pusch_rssi.cu": "0a00adb6822c880f13a18a244b934b9029877ca36be4639fcb916d87f0557826"
+  },
+  "reference": "OAI SIMD functions compiled to original x86 arithmetic; outer geometry independently expressed. Aerial uses independent NumPy FP64 formulas.",
+  "wrap": "Physical carrier wrap handled as two weighted regions; the original fixture is contiguous; no claim of reproducing OAI out-of-bound behavior for arbitrary allocation."
+}

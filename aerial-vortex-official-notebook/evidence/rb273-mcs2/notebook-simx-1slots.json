@@ -1,0 +1,176 @@
+{
+  "status": "passed",
+  "profile": {
+    "RB": 273,
+    "MCS": 2,
+    "BG": 2,
+    "F": 3276,
+    "CARRIER": 3276,
+    "NS": 14,
+    "NR": 2,
+    "NP": 1638,
+    "A": 13576,
+    "B": 13600,
+    "TBCRC": 24,
+    "CB": 4,
+    "DATA": 3400,
+    "KP": 3424,
+    "K": 3520,
+    "Z": 352,
+    "W": 11,
+    "KB": 10,
+    "M": 42,
+    "N": 52,
+    "NNZ": 197,
+    "G": 72072,
+    "RE": 36036
+  },
+  "notebook_sha256": "60403fd7afc7ced8fec5fbb204f67068e9e412c6e9a9d57662f034ecb1423cac",
+  "seed": 20261124,
+  "num_slots": 1,
+  "snr_db": [
+    0.0,
+    20.0
+  ],
+  "rows": [
+    {
+      "snr_db": 0.0,
+      "receiver": "Fused",
+      "trials": 1,
+      "tb_errors": 0,
+      "bler": 0.0,
+      "mean_rx_cycles": 7018978.0,
+      "mean_tx_cycles": 2172037.0,
+      "crc_failures": 0,
+      "mean_iterations": 2.0
+    },
+    {
+      "snr_db": 0.0,
+      "receiver": "Separable",
+      "trials": 1,
+      "tb_errors": 0,
+      "bler": 0.0,
+      "mean_rx_cycles": 7018946.0,
+      "mean_tx_cycles": 2172037.0,
+      "crc_failures": 0,
+      "mean_iterations": 2.0
+    },
+    {
+      "snr_db": 20.0,
+      "receiver": "Fused",
+      "trials": 1,
+      "tb_errors": 0,
+      "bler": 0.0,
+      "mean_rx_cycles": 4860965.0,
+      "mean_tx_cycles": 2172029.0,
+      "crc_failures": 0,
+      "mean_iterations": 1.0
+    },
+    {
+      "snr_db": 20.0,
+      "receiver": "Separable",
+      "trials": 1,
+      "tb_errors": 0,
+      "bler": 0.0,
+      "mean_rx_cycles": 4860933.0,
+      "mean_tx_cycles": 2172029.0,
+      "crc_failures": 0,
+      "mean_iterations": 1.0
+    }
+  ],
+  "records": [
+    {
+      "snr_db": 0.0,
+      "slot": 0,
+      "receiver": "Fused",
+      "cycles": 7018978,
+      "stage_cycles": [
+        251560,
+        31015,
+        747436,
+        352845,
+        4666172,
+        969950
+      ],
+      "iterations": 2,
+      "syndrome": 0,
+      "crc": 0,
+      "noise": [
+        0.9188712239265442,
+        0.9105905890464783
+      ],
+      "tx_cycles": 2172037
+    },
+    {
+      "snr_db": 0.0,
+      "slot": 0,
+      "receiver": "Separable",
+      "cycles": 7018946,
+      "stage_cycles": [
+        251528,
+        31015,
+        747436,
+        352845,
+        4666172,
+        969950
+      ],
+      "iterations": 2,
+      "syndrome": 0,
+      "crc": 0,
+      "noise": [
+        0.9188712239265442,
+        0.9105905890464783
+      ],
+      "tx_cycles": 2172037
+    },
+    {
+      "snr_db": 20.0,
+      "slot": 0,
+      "receiver": "Fused",
+      "cycles": 4860965,
+      "stage_cycles": [
+        251560,
+        31364,
+        772287,
+        359784,
+        2476020,
+        969950
+      ],
+      "iterations": 1,
+      "syndrome": 0,
+      "crc": 0,
+      "noise": [
+        0.009069702588021755,
+        0.009426639415323734
+      ],
+      "tx_cycles": 2172029
+    },
+    {
+      "snr_db": 20.0,
+      "slot": 0,
+      "receiver": "Separable",
+      "cycles": 4860933,
+      "stage_cycles": [
+        251528,
+        31364,
+        772287,
+        359784,
+        2476020,
+        969950
+      ],
+      "iterations": 1,
+      "syndrome": 0,
+      "crc": 0,
+      "noise": [
+        0.009069702588021755,
+        0.009426639415323734
+      ],
+      "tx_cycles": 2172029
+    }
+  ],
+  "host_clock": "monotonic perf_counter",
+  "host_average_seconds": {
+    "Fused": 19.328268124999994,
+    "Separable": 19.120441842499957
+  }
+}

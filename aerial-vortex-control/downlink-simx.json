@@ -1,0 +1,100 @@
+{
+  "status": "passed",
+  "driver": "simx",
+  "rows": [
+    {
+      "channel": "PDCCH",
+      "level": 1,
+      "symbols": 1,
+      "interleaver": 0,
+      "cycles": [
+        22350,
+        858,
+        4856,
+        1540
+      ],
+      "mapped_re": 72
+    },
+    {
+      "channel": "PDCCH",
+      "level": 4,
+      "symbols": 2,
+      "interleaver": 2,
+      "cycles": [
+        58459,
+        1817,
+        4857,
+        3743
+      ],
+      "mapped_re": 288
+    },
+    {
+      "channel": "PDCCH",
+      "level": 8,
+      "symbols": 3,
+      "interleaver": 3,
+      "cycles": [
+        58459,
+        2901,
+        4899,
+        5785
+      ],
+      "mapped_re": 576
+    },
+    {
+      "channel": "PDCCH",
+      "level": 16,
+      "symbols": 2,
+      "interleaver": 0,
+      "cycles": [
+        58459,
+        5119,
+        4950,
+        10780
+      ],
+      "mapped_re": 1152
+    },
+    {
+      "channel": "SSB",
+      "nid": 0,
+      "Lmax": 4,
+      "block": 3,
+      "cycles": [
+        57292,
+        2901,
+        4860,
+        5962,
+        1985
+      ],
+      "mapped_re": 830
+    },
+    {
+      "channel": "SSB",
+      "nid": 1007,
+      "Lmax": 8,
+      "block": 7,
+      "cycles": [
+        57259,
+        2901,
+        4861,
+        6031,
+        1987
+      ],
+      "mapped_re": 830
+    },
+    {
+      "channel": "SSB",
+      "nid": 421,
+      "Lmax": 64,
+      "block": 56,
+      "cycles": [
+        57259,
+        2901,
+        4829,
+        5913,
+        1982
+      ],
+      "mapped_re": 830
+    }
+  ]
+}

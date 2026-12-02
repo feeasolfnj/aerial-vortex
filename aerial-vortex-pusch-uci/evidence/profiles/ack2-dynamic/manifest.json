@@ -1,0 +1,39 @@
+{
+  "profile": {
+    "RB": 25,
+    "MCS": 14,
+    "QM": 4,
+    "RATE10": 5530,
+    "LAYERS": 2,
+    "FILTER_IN": 4,
+    "BG": 1,
+    "F": 300,
+    "CARRIER": 3276,
+    "NS": 14,
+    "NR": 2,
+    "NP": 150,
+    "A": 14344,
+    "B": 14368,
+    "TBCRC": 24,
+    "CB": 2,
+    "DATA": 7184,
+    "KP": 7208,
+    "K": 7744,
+    "Z": 352,
+    "W": 11,
+    "KB": 22,
+    "M": 46,
+    "N": 68,
+    "NNZ": 316,
+    "G": 25712,
+    "RE": 6428
+  },
+  "source_sha256": {
+    "$HOME/aerial-cuda-accelerated-ran/cuPHY/src/cuphy/error_correction/nrLDPC.cuh": "48a159991a51986fb63f7f924869aea48479906315374d3c78e5ecf2ed845711",
+    "$HOME/aerial-cuda-accelerated-ran/cuPHY/src/cuphy/modulation_mapper/modulation_mapper.cu": "f177af23f2b14362529bde241065e52a11c9cf38913879eba0077fb310f07484",
+    "$HOME/aerial-cuda-accelerated-ran/build-pyaerial-x86/cuPHY/src/cuphy/LUTS/GOLD_1_SEQ_LUT.h": "5489f7af568ddcd94b13f35e332aad62710eaa48458c4eb4b8fc22830dc65d62",
+    "$HOME/aerial-cuda-accelerated-ran/build-pyaerial-x86/cuPHY/src/cuphy/LUTS/GOLD_2_32_P_LUT.h": "9c5c3cec341b2ecc93521c71adef04c2e31c1d062632344127cd534600f1d1a0",
+    "$HOME/aerial-cuda-accelerated-ran/pyaerial/src/aerial/phy5g/ldpc/util.py": "2f4b88f6438a2d022a446bf442477dd3f6c87bc5cc49afdc1d911a30e84992d1"
+  },
+  "reference": "direct GF(2) solve, independent 38.212 circular buffer mapping and direct Gold sequence; single codeword with L-layer grouping"
+}

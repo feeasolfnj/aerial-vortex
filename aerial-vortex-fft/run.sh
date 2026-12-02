@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+src=$(cd -- "$(dirname -- "$0")" && pwd)
+export VORTEX_FFT_ROOT=${VORTEX_FFT_ROOT:-$HOME/vortex-fft-20261126}
+export VORTEX_RUNTIME=${VORTEX_RUNTIME:-$HOME/vortex-aerial-sweep-20261125/c2-w4-t32/runtime}
+export VORTEX_DRIVER=${VORTEX_DRIVER:-simx}
+export LD_LIBRARY_PATH="$VORTEX_RUNTIME:$VORTEX_FFT_ROOT:$HOME/vortex-tools/llvm-vortex/lib:${LD_LIBRARY_PATH:-}"
+export PYTHONPATH="$src:$HOME/vortex-aerial-ldpc-20261125/python-deps:${PYTHONPATH:-}"
+export PYTHONDONTWRITEBYTECODE=1
+export VORTEX_CP_POLL_TIMEOUT_S=${VORTEX_CP_POLL_TIMEOUT_S:-180}
+cd "$VORTEX_FFT_ROOT"
+if [[ ${1:-} == --bluestein ]];then shift; python3 -u "$src/test_bluestein.py" "$@"; else python3 -u "$src/test_fft.py" "$@"; fi

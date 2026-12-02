@@ -1,0 +1,110 @@
+{
+  "status": "passed",
+  "rows": [
+    {
+      "rb": 1,
+      "symbols": 4,
+      "additional_DMRS": false,
+      "Qm": 2,
+      "A": 3,
+      "E": 72,
+      "front_cycles": [
+        2426,
+        3912,
+        17672,
+        1704,
+        4305,
+        4856,
+        1074
+      ],
+      "decoder_cycles": [
+        1951,
+        8123,
+        2341
+      ]
+    },
+    {
+      "rb": 1,
+      "symbols": 5,
+      "additional_DMRS": false,
+      "Qm": 1,
+      "A": 2,
+      "E": 36,
+      "front_cycles": [
+        2513,
+        4215,
+        31513,
+        1745,
+        4305,
+        4856,
+        1127
+      ],
+      "decoder_cycles": [
+        6302
+      ]
+    },
+    {
+      "rb": 2,
+      "symbols": 8,
+      "additional_DMRS": false,
+      "Qm": 2,
+      "A": 25,
+      "E": 288,
+      "front_cycles": [
+        2812,
+        8750,
+        59026,
+        1927,
+        8984,
+        4856,
+        1803
+      ],
+      "decoder_cycles": [
+        1289,
+        1600632
+      ]
+    },
+    {
+      "rb": 3,
+      "symbols": 10,
+      "additional_DMRS": true,
+      "Qm": 1,
+      "A": 12,
+      "E": 216,
+      "front_cycles": [
+        268148,
+        26234,
+        169461,
+        2291,
+        13380,
+        4856,
+        1143
+      ],
+      "decoder_cycles": [
+        1255,
+        1594172
+      ]
+    },
+    {
+      "rb": 4,
+      "symbols": 14,
+      "additional_DMRS": true,
+      "Qm": 2,
+      "A": 32,
+      "E": 960,
+      "front_cycles": [
+        353949,
+        39506,
+        224525,
+        4609,
+        34687,
+        4895,
+        3366
+      ],
+      "decoder_cycles": [
+        3088,
+        3432486
+      ]
+    }
+  ]
+}

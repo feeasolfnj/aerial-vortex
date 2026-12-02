@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "manual_exact_positions": true,
+  "randomized": 160,
+  "valid": 159,
+  "rejected": 1,
+  "varied_dmrs_or_pre_DMRS_data": 148,
+  "short_or_absent_ack": 44,
+  "uci_only": 43
+}

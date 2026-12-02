@@ -1,0 +1,145 @@
+{
+  "driver": "rtlsim",
+  "geometry": [
+    2,
+    4,
+    32,
+    128
+  ],
+  "no_cuda": true,
+  "rows": [
+    {
+      "name": "rb4-mcs9-l2",
+      "estimator": "wfreq",
+      "pilot_beta": 1.4142135623730951,
+      "layers": 2,
+      "rx_antennas": 4,
+      "rb": 4,
+      "q": 2,
+      "llr_count": 2112,
+      "reference_sign_errors": 0,
+      "raw_bit_errors": 0,
+      "raw_ber": 0.0,
+      "channel_nmse": 0.0002928190806414932,
+      "errors": {
+        "tx": {
+          "max_abs": 6.009046286293124e-08,
+          "normalized_max": 4.2490374502208864e-08
+        },
+        "rx": {
+          "max_abs": 2.102844376131982e-07,
+          "normalized_max": 1.2891929521204814e-07
+        },
+        "ls": {
+          "max_abs": 1.6283418864342177e-07,
+          "normalized_max": 2.1800852149810806e-07
+        },
+        "est": {
+          "max_abs": 2.6223306062097274e-07,
+          "normalized_max": 3.554309002828287e-07
+        },
+        "cov": {
+          "max_abs": 8.827611962380409e-11,
+          "normalized_max": 6.822168250691867e-08
+        },
+        "ri": {
+          "max_abs": 0.00031684628096246095,
+          "normalized_max": 2.746440799124866e-07
+        },
+        "w": {
+          "max_abs": 2.58350477944406e-07,
+          "normalized_max": 2.890804305619085e-07
+        },
+        "gain": {
+          "max_abs": 2.9891315200814006e-08,
+          "normalized_max": 2.990968486172569e-08
+        },
+        "precision": {
+          "max_abs": 0.0005779889011137129,
+          "normalized_max": 3.552021733686734e-07
+        },
+        "E": {
+          "max_abs": 4.1530809162786814e-10,
+          "normalized_max": 4.5937960272156467e-07
+        },
+        "sym": {
+          "max_abs": 3.9335818495523294e-07,
+          "normalized_max": 3.674890746372592e-07
+        },
+        "llr": {
+          "max_abs": 0.0017120256547968893,
+          "normalized_max": 4.887828269339742e-07
+        }
+      },
+      "cycles": {
+        "encoding": {
+          "TB_CB_CRC": 32364,
+          "LDPC_data_parity": 45836,
+          "LDPC_main_parity": 32859,
+          "LDPC_remaining_parity": 18129,
+          "rate_match_scramble": 14455
+        },
+        "layer_mapping": 5805,
+        "test_channel": 15659,
+        "DMRS_OCC_LS": 1347,
+        "channel_interpolation": 34851,
+        "noise_covariance": 7277,
+        "covariance_inverse": 21379,
+        "MMSE_coefficients": 31437,
+        "equalization_LLR": 31824,
+        "decoding": {
+          "descramble": 13410,
+          "rate_recovery": 41796,
+          "LDPC_decode": 701808,
+          "TB_CB_CRC": 54719
+        }
+      },
+      "payload_bytes": 177,
+      "payload_errors": 0,
+      "crc": 0,
+      "iterations": [
+        1
+      ],
+      "syndrome": [
+        0
+      ],
+      "descrambled_hard_errors": 0,
+      "codeword_exact": true,
+      "profile": {
+        "RB": 4,
+        "MCS": 9,
+        "QM": 2,
+        "RATE10": 6790,
+        "LAYERS": 2,
+        "FILTER_IN": 4,
+        "BG": 2,
+        "F": 48,
+        "CARRIER": 3276,
+        "NS": 14,
+        "NR": 2,
+        "NP": 24,
+        "A": 1416,
+        "B": 1432,
+        "TBCRC": 16,
+        "CB": 1,
+        "DATA": 1432,
+        "KP": 1432,
+        "K": 1440,
+        "Z": 144,
+        "W": 5,
+        "KB": 10,
+        "M": 42,
+        "N": 52,
+        "NNZ": 197,
+        "G": 2112,
+        "RE": 1056
+      }
+    }
+  ],
+  "source_sha256": {
+    "$HOME/aerial-cuda-accelerated-ran/cuPHY/src/cuphy/channel_eq/channel_eq.cu": "f5ced6b824474ebfc1a3a1bffe5303697a387711f5e2dc2f39c810b8d8116522",
+    "$HOME/aerial-cuda-accelerated-ran/cuPHY/src/cuphy/ch_est/ch_est.cu": "0cc1cce9e1b88b198f0fb5db6c92f274baa6c40745741d33804c9277ea6eb1b9",
+    "$HOME/aerial-cuda-accelerated-ran/testVectors/cuPhyChEstCoeffs.h5": "6eaccda3ffa94a856adcfdb09c81a5d5de948314d1806bedeffd31ee1c71c387"
+  },
+  "wall_seconds": 67.67761078199999
+}

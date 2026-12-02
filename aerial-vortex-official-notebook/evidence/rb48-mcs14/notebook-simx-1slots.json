@@ -1,0 +1,112 @@
+{
+  "status": "passed",
+  "profile": {
+    "RB": 48,
+    "MCS": 14,
+    "QM": 4,
+    "RATE10": 5530,
+    "FILTER_IN": 8,
+    "BG": 1,
+    "F": 576,
+    "CARRIER": 3276,
+    "NS": 14,
+    "NR": 2,
+    "NP": 288,
+    "A": 13576,
+    "B": 13600,
+    "TBCRC": 24,
+    "CB": 2,
+    "DATA": 6800,
+    "KP": 6824,
+    "K": 7040,
+    "Z": 320,
+    "W": 10,
+    "KB": 22,
+    "M": 46,
+    "N": 68,
+    "NNZ": 316,
+    "G": 25344,
+    "RE": 6336
+  },
+  "notebook_sha256": "60403fd7afc7ced8fec5fbb204f67068e9e412c6e9a9d57662f034ecb1423cac",
+  "seed": 20261124,
+  "num_slots": 1,
+  "snr_db": [
+    30.0
+  ],
+  "rows": [
+    {
+      "snr_db": 30.0,
+      "receiver": "Fused",
+      "trials": 1,
+      "tb_errors": 0,
+      "bler": 0.0,
+      "mean_rx_cycles": 3781762.0,
+      "mean_tx_cycles": 1799006.0,
+      "crc_failures": 0,
+      "mean_iterations": 1.0
+    },
+    {
+      "snr_db": 30.0,
+      "receiver": "Separable",
+      "trials": 1,
+      "tb_errors": 0,
+      "bler": 0.0,
+      "mean_rx_cycles": 3781727.0,
+      "mean_tx_cycles": 1799006.0,
+      "crc_failures": 0,
+      "mean_iterations": 1.0
+    }
+  ],
+  "records": [
+    {
+      "snr_db": 30.0,
+      "slot": 0,
+      "receiver": "Fused",
+      "cycles": 3781762,
+      "stage_cycles": [
+        91463,
+        8507,
+        328499,
+        179545,
+        1872658,
+        1301090
+      ],
+      "iterations": 1,
+      "syndrome": 0,
+      "crc": 0,
+      "noise": [
+        0.000972844019997865,
+        0.0009834782686084509
+      ],
+      "tx_cycles": 1799006
+    },
+    {
+      "snr_db": 30.0,
+      "slot": 0,
+      "receiver": "Separable",
+      "cycles": 3781727,
+      "stage_cycles": [
+        91428,
+        8507,
+        328499,
+        179545,
+        1872658,
+        1301090
+      ],
+      "iterations": 1,
+      "syndrome": 0,
+      "crc": 0,
+      "noise": [
+        0.000972844019997865,
+        0.0009834782686084509
+      ],
+      "tx_cycles": 1799006
+    }
+  ],
+  "host_clock": "monotonic perf_counter",
+  "host_average_seconds": {
+    "Fused": 9.840895328999977,
+    "Separable": 10.130410325999947
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "driver": "simx",
+  "geometry": [
+    2,
+    4,
+    32,
+    128
+  ],
+  "no_cuda": true,
+  "rows": [
+    {
+      "name": "rb25-mcs14-l2",
+      "estimator": "wfreq",
+      "pilot_beta": 1.4142135623730951,
+      "noise_estimator": "unused_CDM",
+      "layers": 2,
+      "rx_antennas": 4,
+      "rb": 25,
+      "q": 4,
+      "llr_count": 26400,
+      "reference_sign_errors": 0,
+      "raw_bit_errors": 0,
+      "raw_ber": 0.0,
+      "channel_nmse": 0.0002882331609725952,
+      "errors": {
+        "tx": {
+          "max_abs": 6.009046286293124e-08,
+          "normalized_max": 4.2490374502208864e-08
+        },
+        "rx": {
+          "max_abs": 2.3409947356399507e-07,
+          "normalized_max": 1.4042734400222057e-07
+        },
+        "ls": {
+          "max_abs": 1.7235178112482794e-07,
+          "normalized_max": 2.2265448808875216e-07
+        },
+        "est": {
+          "max_abs": 2.971943964382183e-07,
+          "normalized_max": 3.871986739553091e-07
+        },
+        "cov": {
+          "max_abs": 2.158246220629323e-10,
+          "normalized_max": 1.942188113108738e-07
+        },
+        "ri": {
+          "max_abs": 0.00038824128841146046,
+          "normalized_max": 2.6995811333365427e-07
+        },
+        "w": {
+          "max_abs": 2.772708601953943e-07,
+          "normalized_max": 3.3368917125397015e-07
+        },
+        "gain": {
+          "max_abs": 2.9810410695496614e-08,
+          "normalized_max": 2.982703123420614e-08
+        },
+        "precision": {
+          "max_abs": 0.000981170165914591,
+          "normalized_max": 5.470430075515431e-07
+        },
+        "E": {
+          "max_abs": 3.654065031241313e-10,
+          "normalized_max": 4.302448572971407e-07
+        },
+        "sym": {
+          "max_abs": 5.362608440855859e-07,
+          "normalized_max": 3.802573328667864e-07
+        },
+        "llr": {
+          "max_abs": 0.0021174151438572153,
+          "normalized_max": 6.753776442552308e-07
+        }
+      },
+      "cycles": {
+        "encoding": {
+          "TB_CB_CRC": 1619165,
+          "LDPC_data_parity": 19814,
+          "LDPC_main_parity": 3542,
+          "LDPC_remaining_parity": 9912,
+          "rate_match_scramble": 71662
+        },
+        "layer_mapping": 35770,
+        "test_channel": 88310,
+        "DMRS_OCC_LS": 4902,
+        "channel_interpolation": 163294,
+        "noise_covariance": 40223,
+        "covariance_inverse": 21449,
+        "MMSE_coefficients": 120322,
+        "equalization_LLR": 348429,
+        "decoding": {
+          "descramble": 168243,
+          "rate_recovery": 295335,
+          "LDPC_decode": 1906272,
+          "TB_CB_CRC": 1374499
+        }
+      },
+      "payload_bytes": 1793,
+      "payload_errors": 0,
+      "crc": 0,
+      "iterations": [
+        1,
+        1
+      ],
+      "syndrome": [
+        0,
+        0
+      ],
+      "descrambled_hard_errors": 0,
+      "codeword_exact": true,
+      "profile": {
+        "RB": 25,
+        "MCS": 14,
+        "QM": 4,
+        "RATE10": 5530,
+        "LAYERS": 2,
+        "FILTER_IN": 4,
+        "BG": 1,
+        "F": 300,
+        "CARRIER": 3276,
+        "NS": 14,
+        "NR": 2,
+        "NP": 150,
+        "A": 14344,
+        "B": 14368,
+        "TBCRC": 24,
+        "CB": 2,
+        "DATA": 7184,
+        "KP": 7208,
+        "K": 7744,
+        "Z": 352,
+        "W": 11,
+        "KB": 22,
+        "M": 46,
+        "N": 68,
+        "NNZ": 316,
+        "G": 26400,
+        "RE": 6600
+      }
+    }
+  ],
+  "source_sha256": {
+    "$HOME/aerial-cuda-accelerated-ran/cuPHY/src/cuphy/channel_eq/channel_eq.cu": "f5ced6b824474ebfc1a3a1bffe5303697a387711f5e2dc2f39c810b8d8116522",
+    "$HOME/aerial-cuda-accelerated-ran/cuPHY/src/cuphy/ch_est/ch_est.cu": "0cc1cce9e1b88b198f0fb5db6c92f274baa6c40745741d33804c9277ea6eb1b9",
+    "$HOME/aerial-cuda-accelerated-ran/testVectors/cuPhyChEstCoeffs.h5": "6eaccda3ffa94a856adcfdb09c81a5d5de948314d1806bedeffd31ee1c71c387"
+  },
+  "wall_seconds": 13.703492231999974
+}

@@ -1,0 +1,523 @@
+{
+  "status": "passed",
+  "driver": "simx",
+  "preflight": true,
+  "notebooks": [
+    {
+      "notebook": "example_srs_tx_rx.ipynb",
+      "sha256": "f6f30a63de9f3dc3a4180737eaa8f8aad11d2b0f728e9088d51d8311578dd66c",
+      "executed_cells": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "parameter_override": {
+        "channel_type": "tdl"
+      },
+      "metrics": {
+        "nmse_to_original_plot_cfr": 0.10594221204519272,
+        "estimates": [
+          136,
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "notebook": "example_csi_rs_tx_rx.ipynb",
+      "sha256": "3355c3d87c947b61ffd792913107bd4e6b3e5ed7557918a84db41a5fb0deff8d",
+      "executed_cells": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "parameter_override": {
+        "channel_type": "tdl"
+      },
+      "metrics": {
+        "nmse_to_pilot_locations": 0.005179943051189184,
+        "estimates": [
+          273,
+          8,
+          2
+        ]
+      }
+    }
+  ],
+  "records": [
+    {
+      "case": "CSI-RS TX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 15550,
+      "cycle_stages": {
+        "CSI Gold": 14091,
+        "CSI mapping": 1459
+      }
+    },
+    {
+      "case": "CSI-RS RX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 16115,
+      "cycle_stages": {
+        "CSI Gold": 14091,
+        "CSI correlation/CDM": 2024
+      }
+    },
+    {
+      "case": "CSI-RS TX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 15480,
+      "cycle_stages": {
+        "CSI Gold": 14091,
+        "CSI mapping": 1389
+      }
+    },
+    {
+      "case": "CSI-RS RX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 15998,
+      "cycle_stages": {
+        "CSI Gold": 14091,
+        "CSI correlation/CDM": 1907
+      }
+    },
+    {
+      "case": "CSI-RS TX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 16073,
+      "cycle_stages": {
+        "CSI Gold": 14091,
+        "CSI mapping": 1982
+      }
+    },
+    {
+      "case": "CSI-RS RX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 16698,
+      "cycle_stages": {
+        "CSI Gold": 14091,
+        "CSI correlation/CDM": 2607
+      }
+    },
+    {
+      "case": "CSI-RS TX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 16296,
+      "cycle_stages": {
+        "CSI Gold": 14091,
+        "CSI mapping": 2205
+      }
+    },
+    {
+      "case": "CSI-RS RX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 16752,
+      "cycle_stages": {
+        "CSI Gold": 14114,
+        "CSI correlation/CDM": 2638
+      }
+    },
+    {
+      "case": "CSI-RS TX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 16358,
+      "cycle_stages": {
+        "CSI Gold": 14091,
+        "CSI mapping": 2267
+      }
+    },
+    {
+      "case": "CSI-RS RX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 16921,
+      "cycle_stages": {
+        "CSI Gold": 14114,
+        "CSI correlation/CDM": 2807
+      }
+    },
+    {
+      "case": "CSI-RS TX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 16606,
+      "cycle_stages": {
+        "CSI Gold": 14091,
+        "CSI mapping": 2515
+      }
+    },
+    {
+      "case": "CSI-RS RX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 17052,
+      "cycle_stages": {
+        "CSI Gold": 14115,
+        "CSI correlation/CDM": 2937
+      }
+    },
+    {
+      "case": "CSI-RS TX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 16694,
+      "cycle_stages": {
+        "CSI Gold": 14118,
+        "CSI mapping": 2576
+      }
+    },
+    {
+      "case": "CSI-RS RX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 17189,
+      "cycle_stages": {
+        "CSI Gold": 14115,
+        "CSI correlation/CDM": 3074
+      }
+    },
+    {
+      "case": "CSI-RS TX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 18676,
+      "cycle_stages": {
+        "CSI Gold": 14118,
+        "CSI mapping": 4558
+      }
+    },
+    {
+      "case": "CSI-RS RX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 18680,
+      "cycle_stages": {
+        "CSI Gold": 14111,
+        "CSI correlation/CDM": 4569
+      }
+    },
+    {
+      "case": "CSI-RS TX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 16838,
+      "cycle_stages": {
+        "CSI Gold": 14118,
+        "CSI mapping": 2720
+      }
+    },
+    {
+      "case": "CSI-RS RX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 17660,
+      "cycle_stages": {
+        "CSI Gold": 14104,
+        "CSI correlation/CDM": 3556
+      }
+    },
+    {
+      "case": "CSI-RS TX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 19345,
+      "cycle_stages": {
+        "CSI Gold": 14117,
+        "CSI mapping": 5228
+      }
+    },
+    {
+      "case": "CSI-RS RX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 19290,
+      "cycle_stages": {
+        "CSI Gold": 14122,
+        "CSI correlation/CDM": 5168
+      }
+    },
+    {
+      "case": "CSI-RS TX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 17290,
+      "cycle_stages": {
+        "CSI Gold": 14117,
+        "CSI mapping": 3173
+      }
+    },
+    {
+      "case": "CSI-RS RX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 18095,
+      "cycle_stages": {
+        "CSI Gold": 14130,
+        "CSI correlation/CDM": 3965
+      }
+    },
+    {
+      "case": "CSI-RS TX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 19709,
+      "cycle_stages": {
+        "CSI Gold": 14123,
+        "CSI mapping": 5586
+      }
+    },
+    {
+      "case": "CSI-RS RX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 19620,
+      "cycle_stages": {
+        "CSI Gold": 14133,
+        "CSI correlation/CDM": 5487
+      }
+    },
+    {
+      "case": "CSI-RS TX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 17520,
+      "cycle_stages": {
+        "CSI Gold": 14126,
+        "CSI mapping": 3394
+      }
+    },
+    {
+      "case": "CSI-RS RX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 18715,
+      "cycle_stages": {
+        "CSI Gold": 14091,
+        "CSI correlation/CDM": 4624
+      }
+    },
+    {
+      "case": "CSI-RS TX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 20274,
+      "cycle_stages": {
+        "CSI Gold": 14125,
+        "CSI mapping": 6149
+      }
+    },
+    {
+      "case": "CSI-RS RX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 20179,
+      "cycle_stages": {
+        "CSI Gold": 14091,
+        "CSI correlation/CDM": 6088
+      }
+    },
+    {
+      "case": "CSI-RS TX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 25241,
+      "cycle_stages": {
+        "CSI Gold": 14122,
+        "CSI mapping": 11119
+      }
+    },
+    {
+      "case": "CSI-RS RX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 24858,
+      "cycle_stages": {
+        "CSI Gold": 14119,
+        "CSI correlation/CDM": 10739
+      }
+    },
+    {
+      "case": "CSI-RS TX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 18352,
+      "cycle_stages": {
+        "CSI Gold": 14091,
+        "CSI mapping": 4261
+      }
+    },
+    {
+      "case": "CSI-RS RX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 22096,
+      "cycle_stages": {
+        "CSI Gold": 14128,
+        "CSI correlation/CDM": 7968
+      }
+    },
+    {
+      "case": "CSI-RS TX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 22107,
+      "cycle_stages": {
+        "CSI Gold": 14091,
+        "CSI mapping": 8016
+      }
+    },
+    {
+      "case": "CSI-RS RX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 23949,
+      "cycle_stages": {
+        "CSI Gold": 14105,
+        "CSI correlation/CDM": 9844
+      }
+    },
+    {
+      "case": "CSI-RS TX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 27916,
+      "cycle_stages": {
+        "CSI Gold": 14091,
+        "CSI mapping": 13825
+      }
+    },
+    {
+      "case": "CSI-RS RX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 23500,
+      "cycle_stages": {
+        "CSI Gold": 14105,
+        "CSI correlation/CDM": 9395
+      }
+    },
+    {
+      "case": "SRS TX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 900751,
+      "cycle_stages": {
+        "SRS ZC": 889265,
+        "SRS mapping": 11486
+      }
+    },
+    {
+      "case": "SRS RX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 1673806,
+      "cycle_stages": {
+        "SRS ZC": 889318,
+        "SRS ZC removal": 35911,
+        "SRS wide filter": 224843,
+        "SRS delay": 110296,
+        "SRS narrow filter": 310274,
+        "SRS PRG/metrics": 103164
+      }
+    },
+    {
+      "case": "SRS TX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 901782,
+      "cycle_stages": {
+        "SRS ZC": 890296,
+        "SRS mapping": 11486
+      }
+    },
+    {
+      "case": "SRS RX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 1674709,
+      "cycle_stages": {
+        "SRS ZC": 889318,
+        "SRS ZC removal": 35963,
+        "SRS wide filter": 224843,
+        "SRS delay": 111147,
+        "SRS narrow filter": 310274,
+        "SRS PRG/metrics": 103164
+      }
+    },
+    {
+      "case": "CSI-RS TX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 74917,
+      "cycle_stages": {
+        "CSI Gold": 14105,
+        "CSI mapping": 60812
+      }
+    },
+    {
+      "case": "CSI-RS RX",
+      "cores": 2,
+      "warps": 4,
+      "threads": 32,
+      "cycle_total": 110740,
+      "cycle_stages": {
+        "CSI Gold": 14116,
+        "CSI correlation/CDM": 96624
+      }
+    }
+  ]
+}

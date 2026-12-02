@@ -1,0 +1,18 @@
+{
+  "name": "pdsch16",
+  "seed": 2026112505,
+  "slot": 5,
+  "start": 1,
+  "dmrs": [
+    3,
+    8,
+    12
+  ],
+  "id": 123,
+  "scid": 1,
+  "rnti": 4321,
+  "data_id": 17,
+  "beta_qam": 0.8,
+  "beta_dmrs": 1.25,
+  "half": true
+}

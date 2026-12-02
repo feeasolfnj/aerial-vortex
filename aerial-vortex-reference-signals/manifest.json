@@ -1,0 +1,8 @@
+{
+  "csi_rows": 18,
+  "csi_header_sha256": "4260c6d08b89049de06451c1992eefbdfd24f33c2bb815358c618e1713f113c3",
+  "srs_source_sha256": "61b55c1aa9a892d4abfc227f9f75d0ec4f5482856939b47abc3bb21a368a5c1b",
+  "coeff_sha256": "6eaccda3ffa94a856adcfdb09c81a5d5de948314d1806bedeffd31ee1c71c387",
+  "gold_lut_sha256": "79e86887ce7653d4650d088e017b3ed02382736fb5ab16a327337103a244ffaa",
+  "tdl_sha256": "7cca87da4bc030032ad59bc96d23c472b73aac8bca91e43109e5ee40805499da"
+}

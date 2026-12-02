@@ -1,0 +1,23 @@
+{
+  "name": "z224",
+  "z": 224,
+  "bg": 1,
+  "a": 9480,
+  "cb": 2,
+  "k": 4928,
+  "kprime": 4776,
+  "filler": 152,
+  "e": 7200,
+  "g": 14400,
+  "qm": 2,
+  "rv": 0,
+  "llr_scale": 1.0,
+  "max_iterations": 12,
+  "input_hard_errors": 0,
+  "expected_tb_crc": 0,
+  "expected_cb_crc": [
+    0,
+    0
+  ],
+  "note": "Actual historic Aerial-cross-checked PDSCH MCS9 reference, ideal LLR"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "link50-front-flat",
+  "slot": 0,
+  "dmrs_id": 41,
+  "scid": 0,
+  "cinit": 40435753,
+  "dmrs_symbols": [
+    0,
+    5,
+    10
+  ],
+  "nominal_noise_variance": 0.0,
+  "esn0_db": null,
+  "noise_estimate": 4.38237245650915e-07,
+  "noise_inv": 3981.07177734375,
+  "estimated_channel_nmse": 6.113582083164171e-07,
+  "initial_hard_errors": 0,
+  "channel_model": "ideal static SISO frequency domain, no CFO/time variation; 30 kHz SCS"
+}

@@ -1,0 +1,5 @@
+{
+  "coeff_file": "$HOME/aerial-cuda-accelerated-ran/testVectors/cuPhyChEstCoeffs.h5",
+  "sha256": "6eaccda3ffa94a856adcfdb09c81a5d5de948314d1806bedeffd31ee1c71c387",
+  "filter": "WFreq4, ShiftSeq4, UnShiftSeq4; Aerial 4 input PRB/2 output PRB path, grid0; static time-averaged LS"
+}

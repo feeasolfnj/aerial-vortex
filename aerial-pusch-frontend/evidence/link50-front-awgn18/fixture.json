@@ -1,0 +1,19 @@
+{
+  "name": "link50-front-awgn18",
+  "slot": 0,
+  "dmrs_id": 41,
+  "scid": 0,
+  "cinit": 40435753,
+  "dmrs_symbols": [
+    0,
+    5,
+    10
+  ],
+  "nominal_noise_variance": 0.015848931924611134,
+  "esn0_db": 18.0,
+  "noise_estimate": 0.01515007249142296,
+  "noise_inv": 66.00628662109375,
+  "estimated_channel_nmse": 0.0008497315322638363,
+  "initial_hard_errors": 56,
+  "channel_model": "ideal static SISO frequency domain, no CFO/time variation; 30 kHz SCS"
+}

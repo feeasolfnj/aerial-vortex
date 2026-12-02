@@ -1,0 +1,120 @@
+{
+  "status": "passed",
+  "driver": "simx",
+  "cores": 2,
+  "warps": 4,
+  "threads": 32,
+  "rows": [
+    {
+      "A": 12,
+      "E": 64,
+      "N": 64,
+      "list": 8,
+      "batch": 2,
+      "pc": 3,
+      "encoding_cycles": [
+        15022,
+        822
+      ],
+      "decoding_cycles": [
+        996,
+        4254151
+      ]
+    },
+    {
+      "A": 12,
+      "E": 230,
+      "N": 256,
+      "list": 4,
+      "batch": 2,
+      "pc": 3,
+      "encoding_cycles": [
+        41756,
+        1944
+      ],
+      "decoding_cycles": [
+        2031,
+        7982633
+      ]
+    },
+    {
+      "A": 32,
+      "E": 100,
+      "N": 128,
+      "list": 4,
+      "batch": 2,
+      "pc": 0,
+      "encoding_cycles": [
+        27696,
+        1141
+      ],
+      "decoding_cycles": [
+        1162,
+        8103093
+      ]
+    },
+    {
+      "A": 32,
+      "E": 80,
+      "N": 128,
+      "list": 2,
+      "batch": 2,
+      "pc": 0,
+      "encoding_cycles": [
+        27696,
+        1085
+      ],
+      "decoding_cycles": [
+        1190,
+        4329601
+      ]
+    },
+    {
+      "A": 20,
+      "E": 400,
+      "N": 256,
+      "list": 1,
+      "batch": 2,
+      "pc": 0,
+      "encoding_cycles": [
+        43393,
+        2903
+      ],
+      "decoding_cycles": [
+        2748,
+        1615933
+      ]
+    },
+    {
+      "A": 500,
+      "E": 1000,
+      "N": 1024,
+      "list": 1,
+      "batch": 1,
+      "pc": 0,
+      "encoding_cycles": [
+        232967,
+        3506
+      ],
+      "decoding_cycles": [
+        4157,
+        7500708
+      ]
+    },
+    {
+      "A": 361,
+      "E": 1120,
+      "N": 512,
+      "segments": 2,
+      "list": 1,
+      "encoding_cycles": [
+        106809,
+        3699
+      ],
+      "decoding_cycles": [
+        3909,
+        3552312
+      ]
+    }
+  ]
+}

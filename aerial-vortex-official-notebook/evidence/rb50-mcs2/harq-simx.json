@@ -1,0 +1,90 @@
+{
+  "status": "passed",
+  "profile": {
+    "RB": 50,
+    "MCS": 2,
+    "QM": 2,
+    "RATE10": 1930,
+    "FILTER_IN": 4,
+    "BG": 2,
+    "F": 600,
+    "CARRIER": 3276,
+    "NS": 14,
+    "NR": 2,
+    "NP": 300,
+    "A": 2472,
+    "B": 2488,
+    "TBCRC": 16,
+    "CB": 1,
+    "DATA": 2488,
+    "KP": 2488,
+    "K": 2560,
+    "Z": 256,
+    "W": 8,
+    "KB": 10,
+    "M": 42,
+    "N": 52,
+    "NNZ": 197,
+    "G": 13200,
+    "RE": 6600
+  },
+  "tx_rv": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "rows": [
+    {
+      "step": 0,
+      "rv": 0,
+      "ndi": 1,
+      "crc": 0,
+      "payload_error_bytes": 0,
+      "soft_max_error": 0.0,
+      "nonzero_positions": 12800,
+      "unsaturated_nonzero": 12800
+    },
+    {
+      "step": 1,
+      "rv": 2,
+      "ndi": 0,
+      "crc": 0,
+      "payload_error_bytes": 0,
+      "soft_max_error": 0.0,
+      "nonzero_positions": 12800,
+      "unsaturated_nonzero": 12800
+    },
+    {
+      "step": 2,
+      "rv": 3,
+      "ndi": 0,
+      "crc": 0,
+      "payload_error_bytes": 0,
+      "soft_max_error": 0.0,
+      "nonzero_positions": 12800,
+      "unsaturated_nonzero": 12759
+    },
+    {
+      "step": 3,
+      "rv": 1,
+      "ndi": 0,
+      "crc": 0,
+      "payload_error_bytes": 0,
+      "soft_max_error": 0.0,
+      "nonzero_positions": 12800,
+      "unsaturated_nonzero": 11502
+    },
+    {
+      "step": 4,
+      "rv": 0,
+      "ndi": 1,
+      "crc": 0,
+      "payload_error_bytes": 0,
+      "soft_max_error": 0.0,
+      "nonzero_positions": 12800,
+      "unsaturated_nonzero": 12800
+    }
+  ],
+  "reference": "independent uncompressed circular positions, filler skipping, inverse interleaving, additive soft state"
+}

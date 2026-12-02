@@ -1,0 +1,176 @@
+{
+  "name": "rtl-dynamic",
+  "driver": "simx",
+  "geometry": {
+    "cores": 2,
+    "warps": 4,
+    "threads": 32
+  },
+  "rb": 4,
+  "layers": 1,
+  "rx_antennas": 2,
+  "qm": 2,
+  "lengths": {
+    "ack": 18,
+    "reserved": 18,
+    "csi1": 84,
+    "csi2": 102,
+    "sch": 870
+  },
+  "uci_bits": {
+    "ack": 2,
+    "csi1": 12,
+    "csi2": 16
+  },
+  "uci": {
+    "ack": {
+      "bits": [
+        1,
+        0
+      ],
+      "status": [
+        0.999873697757721
+      ],
+      "valid": true,
+      "cycles": {
+        "simplex_decode": 3964,
+        "unpack_bits": 724
+      }
+    },
+    "csi1": {
+      "bits": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "valid": true,
+      "cycles": {
+        "polar_rate_recovery": 1136,
+        "polar_decode": 2330134
+      }
+    },
+    "csi2": {
+      "bits": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "status": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "valid": true,
+      "cycles": {
+        "polar_rate_recovery": 980,
+        "polar_decode": 2615715
+      }
+    }
+  },
+  "punctured": {
+    "sch": 0,
+    "ack": 0,
+    "csi1": 0,
+    "csi2": 18
+  },
+  "placeholder_x": 0,
+  "placeholder_y": 0,
+  "raw_hard_errors": 0,
+  "channel_nmse": 5.741722634411417e-05,
+  "TB": {
+    "bytes": 24,
+    "crc": 0,
+    "payload_errors": 0,
+    "CB": 1,
+    "Z": 26,
+    "BG": 2,
+    "iterations": [
+      1
+    ]
+  },
+  "CSI2_derived": {
+    "index": 2,
+    "A2": 16,
+    "rate_match_bits": 102,
+    "sch_bits": 870,
+    "allocation_on_device": true
+  },
+  "cycles": {
+    "ULSCH_encode": {
+      "TB_CB_CRC": 12246,
+      "LDPC_data_parity": 29944,
+      "LDPC_main_parity": 21403,
+      "LDPC_remaining_parity": 15726,
+      "rate_match": 16010
+    },
+    "ack_encode": {
+      "short_encode": 1340
+    },
+    "csi1_encode": {
+      "polar_encode": 23796,
+      "polar_rate_match": 843
+    },
+    "csi2_encode": {
+      "polar_encode": 24472,
+      "polar_rate_match": 858
+    },
+    "shared_Gold": 4857,
+    "mux_scramble": 34951,
+    "layer_mapping": 3420,
+    "test_channel": 7343,
+    "radio_receive": {
+      "DMRS_OCC_LS": 1322,
+      "channel_interpolation": 15499,
+      "noise_covariance": 7275,
+      "covariance_inverse": 4680,
+      "MMSE_coefficients": 6558,
+      "equalization_LLR": 17207
+    },
+    "ack_demux": 1122,
+    "csi1_demux": 1083,
+    "CSI2_control": 6304,
+    "csi2_demux": 1134,
+    "ULSCH_demux": 3715,
+    "ULSCH_decode": {
+      "rate_recovery": 8943,
+      "LDPC_decode": 345993,
+      "TB_CB_CRC": 9030
+    }
+  },
+  "exact_TX": true,
+  "exact_demux": true,
+  "receiver_only_verified": true,
+  "no_cuda": true,
+  "wall_seconds": 9.933294444000012
+}

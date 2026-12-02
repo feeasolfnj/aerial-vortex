@@ -1,0 +1,169 @@
+{
+  "profile": {
+    "RB": 273,
+    "MCS": 2,
+    "QM": 2,
+    "RATE10": 1930,
+    "FILTER_IN": 4,
+    "BG": 2,
+    "F": 3276,
+    "CARRIER": 3276,
+    "NS": 14,
+    "NR": 2,
+    "NP": 1638,
+    "A": 13576,
+    "B": 13600,
+    "TBCRC": 24,
+    "CB": 4,
+    "DATA": 3400,
+    "KP": 3424,
+    "K": 3520,
+    "Z": 352,
+    "W": 11,
+    "KB": 10,
+    "M": 42,
+    "N": 52,
+    "NNZ": 197,
+    "G": 72072,
+    "RE": 36036
+  },
+  "n_fft": 4096,
+  "cp": [
+    352,
+    288,
+    288,
+    288,
+    288,
+    288,
+    288,
+    288,
+    288,
+    288,
+    288,
+    288,
+    288,
+    288
+  ],
+  "samples": 61440,
+  "channel": "deterministic two-tap per antenna, no noise, CP longer than channel delay",
+  "antenna_taps": [
+    [
+      [
+        0,
+        0.82,
+        0.13
+      ],
+      [
+        3,
+        0.03,
+        -0.015
+      ]
+    ],
+    [
+      [
+        0,
+        0.7,
+        -0.23
+      ],
+      [
+        5,
+        0.018,
+        0.025
+      ]
+    ]
+  ],
+  "payload_bytes": 1697,
+  "ofdm_tx_cycles": {
+    "grid_pack": 219322,
+    "tile": 1254776,
+    "width512": 267543,
+    "width1024": 191978,
+    "width2048": 286760,
+    "width4096": 270851,
+    "scale": 190482,
+    "cp_insert": 224789
+  },
+  "ofdm_rx_cycles": [
+    {
+      "cp_remove": 225138,
+      "tile": 1208619,
+      "width512": 273314,
+      "width1024": 197613,
+      "width2048": 279946,
+      "width4096": 265546,
+      "scale": 189277,
+      "grid_extract": 174237
+    },
+    {
+      "cp_remove": 225139,
+      "tile": 1208619,
+      "width512": 273314,
+      "width1024": 197613,
+      "width2048": 279946,
+      "width4096": 265546,
+      "scale": 189277,
+      "grid_extract": 174237
+    }
+  ],
+  "tx_cycles": 2123867,
+  "channel_frequency_errors": [
+    {
+      "max_abs": 5.204896988151116e-07,
+      "normalized_max": 4.2608184302781283e-07,
+      "rms": 1.3301875099668744e-07
+    },
+    {
+      "max_abs": 4.874672417325265e-07,
+      "normalized_max": 4.4903715356064375e-07,
+      "rms": 1.1887971292838114e-07
+    }
+  ],
+  "receivers": [
+    {
+      "slot": 0,
+      "receiver": "Fused",
+      "cycles": 5014284,
+      "stage_cycles": [
+        253177,
+        36828,
+        774874,
+        508219,
+        2471236,
+        969950
+      ],
+      "iterations": 1,
+      "syndrome": 0,
+      "crc": 0,
+      "noise": [
+        3.460867503690679e-07,
+        2.751183387772471e-07
+      ],
+      "tx_cycles": 2123867
+    },
+    {
+      "slot": 0,
+      "receiver": "Separable",
+      "cycles": 5013994,
+      "stage_cycles": [
+        253222,
+        36828,
+        774881,
+        507877,
+        2471236,
+        969950
+      ],
+      "iterations": 1,
+      "syndrome": 0,
+      "crc": 0,
+      "noise": [
+        3.460867503690679e-07,
+        2.751183387772471e-07
+      ],
+      "tx_cycles": 2123867
+    }
+  ],
+  "payload_errors": 0,
+  "crc_errors": 0,
+  "no_cuda": true,
+  "wall_seconds": 80.848044437
+}
