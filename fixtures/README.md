@@ -6,6 +6,9 @@
   was also compared with the original Aerial encoder.
 - `full-z224-negative.h5`: deliberately corrupted expected result; use only
   for verifying that the benchmark detects wrong outputs.
+- The matching `full-z224-seed*.json` files preserve the original SHA-256
+  and reference-generation metadata. Keep each JSON next to its HDF5 file;
+  the full encoder fixture converter validates this metadata before use.
 - `random-50rb.h5`: original Aerial-format test vector adapted for the
   deterministic synthetic symbol processing benchmark. It includes generated
   IQ, channel/noise and reference data, not captured radio/user traffic.

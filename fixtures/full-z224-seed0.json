@@ -1,0 +1,20 @@
+{
+  "seed": 0,
+  "bg": 1,
+  "zc": 224,
+  "codeblocks": 2,
+  "k": 4928,
+  "filler_bits_per_cb": 152,
+  "payload_bits": 9480,
+  "tb_crc": "24A",
+  "cb_crc": "24B",
+  "puncture": true,
+  "reference_generator": "py3gpp 0.6.0",
+  "reference_algorithms": [
+    "sionna",
+    "thangaraj"
+  ],
+  "full_encoding_reference": true,
+  "official_reference_crosscheck": false,
+  "vector_sha256": "77ea8fd7f85397874a585880300863af0d8189489ccaca93184be4dd0059e5dc"
+}
