@@ -38,6 +38,20 @@ SimX 9 项 OAI、4 项 Aerial，RTLsim 两项代表测试均通过。配置为2�
 
 ## 4. 复现入口
 
+### Aerial 原生验证（推荐，不依赖 XSAI）
+
+```bash
+export AERIAL_SDK=$HOME/aerial-cuda-accelerated-ran
+export VORTEX_MEAS_ROOT=$HOME/vortex-measurement-aerial-only
+bash build.sh --aerial-only
+bash run.sh --aerial-only
+VORTEX_DRIVER=rtlsim bash run.sh --aerial-only --quick
+```
+
+只运行 Aerial 两个设备测量阶段，不编译、不加载 OAI 参考库，也不需要其测试数据。RSSI、全槽 RSSI 与早期 HARQ RSSI 对照官方 `5GModel/nr_matlab/shared/measureRssi.m`；RSRP 和均衡前后 SINR 按 `detPusch.m` 与 `cuPHY/test/pusch_rssi/test_pusch_rssi.cpp` 的测量定义检查。噪声及逆 Ree 作为输入，不声称验证了完整噪声估计算法。使用 `AERIAL_REFERENCE_ENGINE=matlab` 或 `octave` 可直接调用未修改的官方 `measureRssi.m`；默认 `auto` 优先选择已安装引擎，无引擎时使用独立 FP64 数学参考，结果 JSON 记录其来源和官方文件 SHA256。这个回退不是执行 MATLAB 源文件的证据。主机参考校验不混入设备周期。原有 OAI 兼容验证使用下方命令，仅在需要与 XSAI 固定点结果比较时使用。
+
+### 旧 XSAI 兼容路线
+
 本机 Ubuntu-22.04 WSL 中：
 
 ```bash

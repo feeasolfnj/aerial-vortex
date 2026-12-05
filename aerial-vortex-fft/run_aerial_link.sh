@@ -6,7 +6,7 @@ export VORTEX_OFFICIAL_ROOT=${VORTEX_OFFICIAL_ROOT:-$HOME/vortex-official-notebo
 export VORTEX_RUNTIME=${VORTEX_RUNTIME:-$HOME/vortex-aerial-sweep-20261125/c2-w4-t32/runtime}
 export VORTEX_DRIVER=simx
 export LD_LIBRARY_PATH="$VORTEX_RUNTIME:$VORTEX_FFT_ROOT:$VORTEX_OFFICIAL_ROOT:$HOME/vortex-tools/llvm-vortex/lib:${LD_LIBRARY_PATH:-}"
-export PYTHONPATH="$src:$src/../aerial-vortex-official-notebook:$HOME/vortex-aerial-ldpc-20261125/python-deps:${PYTHONPATH:-}"
+export PYTHONPATH="$src:$src/../aerial-reference:$src/../aerial-vortex-official-notebook:$HOME/vortex-aerial-ldpc-20261125/python-deps:${PYTHONPATH:-}"
 export PYTHONDONTWRITEBYTECODE=1
 export VORTEX_CP_POLL_TIMEOUT_S=${VORTEX_CP_POLL_TIMEOUT_S:-180}
 cd "$VORTEX_FFT_ROOT"

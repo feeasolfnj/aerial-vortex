@@ -2,6 +2,7 @@ import argparse,json,os,time
 from pathlib import Path
 import numpy as np
 from backend import ROOT,Device,q15,fft,ofdm_tx,ofdm_rx
+import official_model as official
 
 def report(msg): print(msg,flush=True)
 def err(output,reference,tol=3e-6):
@@ -15,13 +16,17 @@ def cp_lengths(n):
     return [n*11//128]+[n*9//128]*13
 
 def main():
-    ap=argparse.ArgumentParser(); ap.add_argument('--quick',action='store_true'); ap.add_argument('--float-only',action='store_true'); args=ap.parse_args()
+    ap=argparse.ArgumentParser(); ap.add_argument('--quick',action='store_true'); ap.add_argument('--float-only',action='store_true'); ap.add_argument('--aerial-only',action='store_true'); args=ap.parse_args()
+    args.float_only |= args.aerial_only
     driver=os.environ.get('VORTEX_DRIVER','simx'); start=time.monotonic()
     if not args.float_only:
         x=np.fromfile(ROOT/'assets/q15-input.bin',np.int16).reshape(-1,2048,2)
         ref=np.fromfile(ROOT/'assets/q15-reference.bin',np.int16).reshape(2,2,len(x),2048,2)
     rng=np.random.default_rng(20261126)
     results={'driver':driver,'q15_validation':[],'q15_benchmark':[],'float_validation':[],'ofdm_validation':[]}
+    if args.aerial_only:
+        results['aerial_reference']=official.provenance(['5GModel/nr_matlab/pxsch/detPusch.m','5GModel/nr_matlab/util/bluestein_fft.m','5GModel/nr_matlab/util/bluestein_ifft.m'])
+        report(results['aerial_reference'])
     with Device() as dev:
         results['geometry']={'cores':dev.cores,'warps_per_core':dev.warps,'threads_per_warp':dev.threads,'block_threads':dev.nt}
         for inv in ([] if args.float_only else [0,1]):
@@ -47,6 +52,7 @@ def main():
                     expected=(np.fft.ifft(z,axis=-1)*n if inv else np.fft.fft(z,axis=-1))
                     if norm=='backward' and inv: expected/=n
                     if norm=='unitary': expected/=np.sqrt(n)
+                    if args.aerial_only: expected=official.transform(z,inv,norm)
                     row=dict(n=n,inverse=inv,normalization=norm,transforms=len(z),cycles=cy,**err(output,expected)); results['float_validation'].append(row); report(row)
         for n,active in ([(4096,3276)] if args.quick else [(2048,1272),(4096,3276)]):
             cp=cp_lengths(n); symbols=len(cp)

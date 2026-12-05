@@ -9,8 +9,12 @@ bench=${XSAI_BENCHMARK:-$work/../xsai-module-benchmark}
 base=${VORTEX_ROOT:-$HOME/vortex};tools=${VORTEX_TOOLS:-$HOME/vortex-tools}
 runtime=${VORTEX_RUNTIME:-$HOME/vortex-aerial-sweep-20261125/c2-w4-t32/runtime}
 mkdir -p "$out/assets";cd "$out"
-PYTHONPATH=$HOME/vortex-aerial-ldpc-20261125/python-deps python3 "$src/prepare.py" "$oai" "$bench" "$sdk" "$out/assets"
-g++ -O2 -std=c++17 -mavx2 -ffp-contract=off -fno-strict-aliasing -fPIC -shared assets/oai_reference.cpp -o liboai_reference.so
+if [[ ${1:-} == --aerial-only ]];then
+  test -f "$sdk/5GModel/nr_matlab/shared/measureRssi.m"
+else
+  PYTHONPATH=$HOME/vortex-aerial-ldpc-20261125/python-deps python3 "$src/prepare.py" "$oai" "$bench" "$sdk" "$out/assets"
+  g++ -O2 -std=c++17 -mavx2 -ffp-contract=off -fno-strict-aliasing -fPIC -shared assets/oai_reference.cpp -o liboai_reference.so
+fi
 clang=$tools/llvm-vortex/bin/clang++
 flags=(--target=riscv32-unknown-elf --sysroot="$tools/riscv32-gnu-toolchain/riscv32-unknown-elf" --gcc-toolchain="$tools/riscv32-gnu-toolchain"
        -Xclang -target-feature -Xclang +xvortex -Xclang -target-feature -Xclang +zicond -mllvm -disable-loop-idiom-all

@@ -8,13 +8,18 @@ bench=${XSAI_BENCHMARK:-$work/../xsai-module-benchmark}
 base=${VORTEX_ROOT:-$HOME/vortex};tools=${VORTEX_TOOLS:-$HOME/vortex-tools}
 runtime=${VORTEX_RUNTIME:-$HOME/vortex-aerial-sweep-20261125/c2-w4-t32/runtime}
 mkdir -p "$out/assets";cd "$out"
-PYTHONPATH=$HOME/vortex-aerial-ldpc-20261125/python-deps python3 "$src/prepare.py" "$out/assets" "$oai" "$bench" "$sdk"
 export LD_LIBRARY_PATH="$tools/llvm-vortex/lib:${LD_LIBRARY_PATH:-}"
-"$tools/llvm-vortex/bin/clang" --target=riscv64-linux-gnu --gcc-toolchain=/usr -march=rv64gcv -mabi=lp64d -O2 -std=gnu11 -I"$oai" -static "$src/rvv_reference.c" -lm -o rvv_reference
-if [[ ${SKIP_RVV_REFERENCE:-0} != 1 ]];then
-  qemu=${QEMU_RISCV64:-qemu-riscv64}; if [[ -x "$out/qemu-riscv64-static.download" && ! ${QEMU_RISCV64+x} ]];then qemu="$out/qemu-riscv64-static.download"; fi
-  "$qemu" --version | head -1 | tee assets/qemu-version.log
-  "$qemu" -cpu rv64,v=true,vlen=256,elen=64,vext_spec=v1.0 ./rvv_reference assets/q15-input.bin assets/q15-reference.bin assets/q15-twiddle.bin 9 | tee assets/rvv-reference.log
+if [[ ${1:-} == --aerial-only ]];then
+  test -f "$sdk/5GModel/nr_matlab/util/bluestein_fft.m"
+  test -f "$sdk/5GModel/nr_matlab/util/bluestein_ifft.m"
+else
+  PYTHONPATH=$HOME/vortex-aerial-ldpc-20261125/python-deps python3 "$src/prepare.py" "$out/assets" "$oai" "$bench" "$sdk"
+  "$tools/llvm-vortex/bin/clang" --target=riscv64-linux-gnu --gcc-toolchain=/usr -march=rv64gcv -mabi=lp64d -O2 -std=gnu11 -I"$oai" -static "$src/rvv_reference.c" -lm -o rvv_reference
+  if [[ ${SKIP_RVV_REFERENCE:-0} != 1 ]];then
+    qemu=${QEMU_RISCV64:-qemu-riscv64}; if [[ -x "$out/qemu-riscv64-static.download" && ! ${QEMU_RISCV64+x} ]];then qemu="$out/qemu-riscv64-static.download"; fi
+    "$qemu" --version | head -1 | tee assets/qemu-version.log
+    "$qemu" -cpu rv64,v=true,vlen=256,elen=64,vext_spec=v1.0 ./rvv_reference assets/q15-input.bin assets/q15-reference.bin assets/q15-twiddle.bin 9 | tee assets/rvv-reference.log
+  fi
 fi
 clang=$tools/llvm-vortex/bin/clang++
 flags=(--target=riscv32-unknown-elf --sysroot="$tools/riscv32-gnu-toolchain/riscv32-unknown-elf" --gcc-toolchain="$tools/riscv32-gnu-toolchain"

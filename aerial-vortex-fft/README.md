@@ -53,6 +53,22 @@ RTLsim 快速回归同时验证 128/2048/4096 点浮点正反变换以及 4096 �
 
 ## 重现
 
+### Aerial 原生验证（推荐，不依赖 XSAI）
+
+```bash
+export AERIAL_SDK=$HOME/aerial-cuda-accelerated-ran
+export VORTEX_FFT_ROOT=$HOME/vortex-fft-aerial-only
+bash build.sh --aerial-only
+bash run.sh --bluestein --size 600 # 50 RB，正向 DFT 与逆向 IDFT
+bash run.sh --aerial-only --quick # FP32 FFT/IFFT 与 OFDM
+# 可选：完整 53 种 Aerial DFT-s-OFDM 尺寸
+bash run.sh --bluestein
+```
+
+上述构建不编译 XSAI RV64 参考程序、不运行 QEMU、不读取 Q15 测试资产。DFT-s-OFDM 长度来自官方 CUDA workspace 的 53 项列表；验证以官方 `5GModel/nr_matlab/util/bluestein_fft.m`、`bluestein_ifft.m` 和 `pxsch/detPusch.m` 的归一化约定为参考。设置 `AERIAL_REFERENCE_ENGINE=matlab` 或 `octave` 可直接执行原始 MATLAB 函数，默认 `auto` 在无引擎时使用独立 NumPy FP64 DFT/IDFT，日志记录具体引擎及源码哈希。参考不计入 Vortex 周期。误差判定为每次变换的最大绝对误差/参考最大幅度小于 `3e-6`（本移植验证阈值，并非宣称 NVIDIA 官方允差）。
+
+### 旧 XSAI 兼容路线
+
 在 WSL Ubuntu-22.04（Vortex SDK 编译工具在此前工作目录）运行：
 
 ```bash

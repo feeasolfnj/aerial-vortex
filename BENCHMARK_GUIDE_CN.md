@@ -461,38 +461,27 @@ bash aerial-pusch-frontend/run.sh simx link50-front-flat 2 4 32 128
 
 ### 7.3 信道测量与 DFT/IDFT
 
-这两项的固定点对照还需要 XSAI/OAI 源码（不一定需要运行 RFsim）。
-下载团队版本并指向实际子目录：
+针对 Aerial 的性能测试与功能核对，选择原生浮点模式，不需要 XSAI、OAI 的 AVX2 参考库或 QEMU。使用官方 Aerial SDK 中 `5GModel/nr_matlab/shared/measureRssi.m`、`util/bluestein_fft.m` 和 `util/bluestein_ifft.m` 的验证路线。若安装 MATLAB 或 Octave，可直接运行这些未修改的上游模型；否则使用独立 FP64 数学参考，日志明确标记实际引擎。
 
 ```bash
-cd "$HOME/airan-work"
-git clone https://github.com/feeasolfnj/XSAI_AIRAN.git
-export OAI_SOURCE="$HOME/airan-work/XSAI_AIRAN/vendor/openairinterface5g"
-export OAI_TOOLS_SOURCE="$OAI_SOURCE/openair1/PHY/TOOLS"
-export XSAI_BENCHMARK="$HOME/airan-work/xsai-module-benchmark"
-```
-
-确认该源码包含测试所用的函数和 RVV FFT 头文件
-`$OAI_TOOLS_SOURCE/oai_dfts_rvv.h`；不同提交需要记录和验证。
-信道测量还使用 x86 AVX2 编译参考函数，FFT 参考依赖
-RV64 工具链、支持 VLEN256 的 QEMU 及对应 XSAI 源码。不是所有仅支持
-Vortex 的宿主机都已安装这些额外依赖。
-
-```bash
+export AERIAL_SDK="$HOME/airan-work/aerial-cuda-accelerated-ran" # 改为官方 SDK 的实际路径
+export VORTEX_MEAS_ROOT="$HOME/vortex-aerial-measurement"
+export VORTEX_FFT_ROOT="$HOME/vortex-aerial-fft"
+# 要求直接执行官方 MATLAB 模型时，明确设置已安装的引擎：
+# export AERIAL_REFERENCE_ENGINE=octave # 或 matlab
 cd "$PORT_REPO/aerial-vortex-measurement"
-bash build.sh
-bash run.sh
-VORTEX_DRIVER=rtlsim bash run.sh --quick
-
+bash build.sh --aerial-only
+bash run.sh --aerial-only --quick
 cd "$PORT_REPO/aerial-vortex-fft"
-bash build.sh
-bash run.sh
-VORTEX_DRIVER=rtlsim bash run.sh --quick
+bash build.sh --aerial-only
+bash run.sh --bluestein --size 600 # 50 RB，DFT 和 IDFT
 ```
+
+将 `VORTEX_DRIVER=rtlsim` 放在运行命令前可选择 RTLsim。`bash run.sh --aerial-only --quick`（FFT 目录）测试 FP32 FFT/IFFT 和时域 OFDM；`bash run.sh --bluestein` 测试官方 53 种长度。注意：这些是 Aerial 原生浮点测量与变换，不能与旧 XSAI INT16 2048 点逐位对照视为完全相同的工作量。
 
 见 [信道测量](aerial-vortex-measurement/README.md)、
 [DFT/IDFT/FFT](aerial-vortex-fft/README.md)。
-这些脚本的参考路径与依赖不能通过跳过正确性检查来省略。
+旧定点兼容测试仍保留，只有主动选择旧路线时才需要 XSAI。
 
 ### 7.4 其他模块入口
 
