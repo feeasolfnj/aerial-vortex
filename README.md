@@ -65,6 +65,18 @@ dependencies. The code requires a Linux (or WSL2) host and the Vortex toolchain.
 The [release validation](RELEASE_VALIDATION.md) records checks rerun directly
 from this publication snapshot.
 
+## Extended validation and performance profiling
+
+| Experiment | Report / reproduction |
+|---|---|
+| Full DLSCH encoder MPM profiling | [12-04 report](validation/ldpc_perf/REPORT_CN.md) |
+| Independent official 5GModel vectors, paired CUDA/Vortex BER and BLER | [Reproduction guide](validation/paired_pusch/README_CN.md) · [12-04 accuracy report](validation/paired_pusch/evidence-20261204/AERIAL_VORTEX_ACCURACY_REPORT_CN.md) |
+| PHY module MPM and XSAI benchmark workload alignment | [Reproduction guide](validation/phy_mpm/README_CN.md) · [12-07 results](validation/phy_mpm/evidence/20261207/summary.md) |
+
+Profiling uses optional host-side MPM collection on SimX. Native Aerial-derived
+and XSAI-compatible workloads are labeled separately. Reported device cycles,
+and hypothetical 2.2 GHz conversions, are not FPGA measurements.
+
 ## Upstream and licensing
 
 - NVIDIA Aerial CUDA-Accelerated RAN, commit

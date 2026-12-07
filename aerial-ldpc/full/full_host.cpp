@@ -69,6 +69,67 @@ static Counter subtract(const std::vector<Counter>& a,const std::vector<Counter>
     }
     return d;
 }
+
+// Optional raw MPM snapshots for the completed stage, following the official
+// runtime's core- versus socket-scoped counter aggregation. The regular
+// benchmark remains unchanged when AERIAL_FULL_PROFILE is not set.
+struct ProfileField {const char* name; uint32_t cls,csr; bool socket;};
+static constexpr ProfileField profile_fields[]={
+    {"core_cycles",VX_DCR_MPM_CLASS_BASE,VX_CSR_MCYCLE,false},
+    {"sched_idle",VX_DCR_MPM_CLASS_CORE,VX_CSR_MPM_SCHED_IDLE,false},
+    {"active_warps",VX_DCR_MPM_CLASS_CORE,VX_CSR_MPM_ACTIVE_WARPS,false},
+    {"issued_warps",VX_DCR_MPM_CLASS_CORE,VX_CSR_MPM_ISSUED_WARPS,false},
+    {"issued_threads",VX_DCR_MPM_CLASS_CORE,VX_CSR_MPM_ISSUED_THREADS,false},
+    {"stall_scrb",VX_DCR_MPM_CLASS_CORE,VX_CSR_MPM_STALL_SCRB,false},
+    {"stall_alu",VX_DCR_MPM_CLASS_CORE,VX_CSR_MPM_STALL_ALU,false},
+    {"stall_lsu",VX_DCR_MPM_CLASS_CORE,VX_CSR_MPM_STALL_LSU,false},
+    {"stall_fetch",VX_DCR_MPM_CLASS_CORE,VX_CSR_MPM_STALL_FETCH,false},
+    {"stall_ibuf",VX_DCR_MPM_CLASS_CORE,VX_CSR_MPM_STALL_IBUF,false},
+    {"stall_opds",VX_DCR_MPM_CLASS_CORE,VX_CSR_MPM_STALL_OPDS,false},
+    {"branches",VX_DCR_MPM_CLASS_CORE,VX_CSR_MPM_BRANCHES,false},
+    {"divergence",VX_DCR_MPM_CLASS_CORE,VX_CSR_MPM_DIVERGENCE,false},
+    {"loads",VX_DCR_MPM_CLASS_CORE,VX_CSR_MPM_LOADS,false},
+    {"load_lt",VX_DCR_MPM_CLASS_CORE,VX_CSR_MPM_LOAD_LT,false},
+    {"icache_reads",VX_DCR_MPM_CLASS_ICACHE,VX_CSR_MPM_ICACHE_READS,true},
+    {"icache_miss",VX_DCR_MPM_CLASS_ICACHE,VX_CSR_MPM_ICACHE_MISS_R,true},
+    {"dcache_reads",VX_DCR_MPM_CLASS_DCACHE,VX_CSR_MPM_DCACHE_READS,true},
+    {"dcache_writes",VX_DCR_MPM_CLASS_DCACHE,VX_CSR_MPM_DCACHE_WRITES,true},
+    {"dcache_miss_r",VX_DCR_MPM_CLASS_DCACHE,VX_CSR_MPM_DCACHE_MISS_R,true},
+    {"dcache_miss_w",VX_DCR_MPM_CLASS_DCACHE,VX_CSR_MPM_DCACHE_MISS_W,true},
+    {"dcache_bank_st",VX_DCR_MPM_CLASS_DCACHE,VX_CSR_MPM_DCACHE_BANK_ST,true},
+    {"lmem_reads",VX_DCR_MPM_CLASS_MEM,VX_CSR_MPM_LMEM_READS,false},
+    {"lmem_writes",VX_DCR_MPM_CLASS_MEM,VX_CSR_MPM_LMEM_WRITES,false},
+    {"lmem_bank_st",VX_DCR_MPM_CLASS_MEM,VX_CSR_MPM_LMEM_BANK_ST,false},
+};
+using Profile=std::array<uint64_t,sizeof(profile_fields)/sizeof(profile_fields[0])>;
+static Profile profile(vx_device_h d,unsigned cores,unsigned socket) {
+    Profile p{};
+    for(size_t i=0;i<p.size();++i) {
+        auto f=profile_fields[i];
+        for(unsigned c=0;c<cores;c+=f.socket?socket:1) {
+            uint64_t x=0; CHECK(vx_device_mpm_query(d,f.cls,f.csr,c,&x)); p[i]+=x;
+        }
+    }
+    return p;
+}
+static void print_profile(const char* name,const Profile& a,const Profile& b) {
+    std::printf("DETAIL name=%s",name);
+    for(size_t i=0;i<a.size();++i) {
+        // SimX resets cache/local-memory and operand collector statistics at
+        // each launch (ProcessorImpl::reset); core MPM fields are free-running.
+        // This diagnostic is deliberately restricted to this SimX semantics.
+        const auto& f=profile_fields[i];
+        bool per_launch=f.cls==VX_DCR_MPM_CLASS_ICACHE || f.cls==VX_DCR_MPM_CLASS_DCACHE ||
+                        f.cls==VX_DCR_MPM_CLASS_MEM || f.csr==VX_CSR_MPM_STALL_OPDS;
+        // Bank collision counters are derived from the crossbars and survive
+        // the per-launch reset even when the cache/local-memory totals reset.
+        if((f.cls==VX_DCR_MPM_CLASS_DCACHE && f.csr==VX_CSR_MPM_DCACHE_BANK_ST) ||
+           (f.cls==VX_DCR_MPM_CLASS_MEM && f.csr==VX_CSR_MPM_LMEM_BANK_ST)) per_launch=false;
+        if(!per_launch && b[i]<a[i]) {std::fprintf(stderr,"Unexpected MPM reset: %s\n",f.name);std::exit(2);}
+        std::printf(" %s=%llu",f.name,(unsigned long long)(per_launch?b[i]:b[i]-a[i]));
+    }
+    std::puts("");
+}
 static void wait_release(vx_event_h e) {
     CHECK(vx_event_wait_value(e,1,VX_TIMEOUT_INFINITE)); CHECK(vx_event_release(e));
 }
@@ -148,6 +209,20 @@ int main(int argc,char** argv) {
             (unsigned long long)cores,(unsigned long long)warps,(unsigned long long)threads);return 2;
     }
     std::printf("CONFIG seed=%s variant=%s BG=1 Zc=224 A=9480 C=2 K=4928 F=152 G=14400 Qm=2 RV=0 cores=%u warps=%u threads=%u batch=%u block_threads=%u\n",seed.c_str(),variant.c_str(),want_cores,want_warps,want_threads,batch,nt);
+    const bool collect_profile=std::getenv("AERIAL_FULL_PROFILE")!=nullptr;
+    uint64_t socket=1,issue_width=1;
+    if(collect_profile) {
+        const char* driver=std::getenv("VORTEX_DRIVER");
+        if(!driver || std::string(driver)!="simx") {
+            std::fprintf(stderr,"AERIAL_FULL_PROFILE currently supports the verified SimX counter semantics only.\n");return 2;
+        }
+        CHECK(vx_device_query(dev,VX_CAPS_SOCKET_SIZE,&socket));
+        CHECK(vx_device_query(dev,VX_CAPS_ISSUE_WIDTH,&issue_width));
+        if(!socket || !issue_width) return 2;
+        std::printf("DETAIL_CONFIG cores=%llu warps=%llu threads=%llu socket=%llu issue_width=%llu\n",
+            (unsigned long long)cores,(unsigned long long)warps,(unsigned long long)threads,
+            (unsigned long long)socket,(unsigned long long)issue_width);
+    }
     vx_queue_info_t qi={sizeof(qi),nullptr,VX_QUEUE_PRIORITY_NORMAL,0}; CHECK(vx_queue_create(dev,&qi,&q));
     unsigned mismatches=0;
     {
@@ -175,7 +250,10 @@ int main(int argc,char** argv) {
         std::printf("TRANSFER stage=input_upload bytes=%zu host_ms=%.3f\n",raw.size(),ms(start,end));
         uint64_t total_cycles=0,total_instrs=0;
         for(auto& stage:s) {
+            Profile p0{},p1{};
+            if(collect_profile) p0=profile(dev,want_cores,socket);
             auto c0=mpm(dev,want_cores); start=Clock::now(); wait_release(stage.enqueue(q));end=Clock::now();auto c1=mpm(dev,want_cores);
+            if(collect_profile) {p1=profile(dev,want_cores,socket);print_profile(stage.name,p0,p1);}
             Counter delta=subtract(c1,c0);
             if(!delta.instrs || !delta.cycles) std::exit(2);
             total_cycles+=delta.cycles;total_instrs+=delta.instrs;

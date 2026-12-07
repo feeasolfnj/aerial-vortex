@@ -1,0 +1,5 @@
+rb,mcs,channel,snr_db,receiver,trials,bits,cuda_bit_errors,cuda_ber,cuda_tb_errors,cuda_bler,cuda_bler_lo,cuda_bler_hi,cuda_crc_failures,vortex_bit_errors,vortex_ber,vortex_tb_errors,vortex_bler,vortex_bler_lo,vortex_bler_hi,vortex_crc_failures,cuda_only_tb_fail,vortex_only_tb_fail,differing_payloads,output_bit_mismatches
+50,2,official CUDA TDL-A,-8.0,Fused,8,19776,6469,0.32711367313915857,7,0.875,0.5291118177871464,0.9775825085499433,7,6197,0.3133596278317152,7,0.875,0.5291118177871464,0.9775825085499433,7,0,0,7,6022
+50,2,official CUDA TDL-A,-4.0,Fused,8,19776,431,0.021794093851132686,2,0.25,0.071479212752109,0.5907245696898311,2,26,0.0013147249190938511,2,0.25,0.071479212752109,0.5907245696898311,2,0,0,2,415
+50,2,official CUDA TDL-A,0.0,Fused,8,19776,0,0.0,0,0.0,0,0.32440756488388023,0,0,0.0,0,0.0,0,0.32440756488388023,0,0,0,0,0
+50,2,official CUDA TDL-A,20.0,Fused,8,19776,0,0.0,0,0.0,0,0.32440756488388023,0,0,0.0,0,0.0,0,0.32440756488388023,0,0,0,0,0

@@ -1,0 +1,15 @@
+{
+  "source": "5GModel/nr_matlab/standalone/standalone_softdemapper/sym_demod_fp16_QAM256.h5",
+  "sha256": "932c4fa9222d2d1697668552ea6b3b876749350457863e74b512b8021aecb793",
+  "count": 800,
+  "symbols": 100,
+  "noise_variance": 2.0,
+  "cycles": 42154,
+  "max_abs_error": 0.0015013813972473145,
+  "rmse": 0.00028575742118912035,
+  "reference_snr_db": 57.24669475626005,
+  "sign_mismatches": 0,
+  "strict_bit_equal": 0,
+  "fp16_equal": 66,
+  "note": "Original HDF5 cuPHY FP16 outputs; current Vortex FP32 max-log is not the same FP16 algorithm."
+}

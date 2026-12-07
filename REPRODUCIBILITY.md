@@ -105,3 +105,11 @@ The published repository is a source and evidence snapshot. The numerical
 results are from the earlier verified setup; script portability edits are checked
 separately. Full clean-machine setup of every backend, statistical BLER parity,
 production cuPHY/FAPI integration and real FPGA testing are outstanding.
+
+## 5. Extended validation
+
+For the supplementary microarchitecture counters, see the
+[MPM and workload-alignment guide](validation/phy_mpm/README_CN.md).
+The [paired PUSCH accuracy study](validation/paired_pusch/evidence-20261204/AERIAL_VORTEX_ACCURACY_REPORT_CN.md)
+and [encoder profiling study](validation/ldpc_perf/REPORT_CN.md) document
+their own test configuration, evidence and limitations.

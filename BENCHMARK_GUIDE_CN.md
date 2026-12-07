@@ -606,6 +606,22 @@ Vortex 时应统一真实工作量、参考、阶段范围、是否包含数据�
 | 模拟器墙钟时间（独立记录） | |
 | 原始测试日志路径 | |
 
+### 9.1 MPM 性能分析与 XSAI 条件对齐
+
+新增 [物理层性能分析与对齐测试手册](validation/phy_mpm/README_CN.md)，
+涵盖八项传统 PHY 指标以及额外负载、原生/兼容实现对照，包含可配置的
+环境路径、完整运行命令和指标解释。准备匹配的 2 核、4 Warp、32 线程
+SimX runtime 及各模块资产后，可从仓库根目录运行：
+
+```bash
+python3 validation/phy_mpm/run_aligned.py prepare
+python3 validation/phy_mpm/run_aligned.py all
+```
+
+[12-07 周期及 MPM 结果](validation/phy_mpm/evidence/20261207/summary.md)
+记录每个模块真实条件、原生与兼容路径及仍未严格等同的边界。
+更多正确性证据见 [官方模型与 BER/BLER 扩展验证](validation/paired_pusch/evidence-20261204/AERIAL_VORTEX_ACCURACY_REPORT_CN.md)。
+
 ## 10. 常见问题
 
 | 问题 | 排查方法 |

@@ -1,0 +1,179 @@
+{
+  "profile": {
+    "RB": 4,
+    "MCS": 2,
+    "QM": 2,
+    "RATE10": 1930,
+    "FILTER_IN": 4,
+    "BG": 2,
+    "F": 48,
+    "CARRIER": 3276,
+    "NS": 14,
+    "NR": 2,
+    "NP": 24,
+    "A": 192,
+    "B": 208,
+    "TBCRC": 16,
+    "CB": 1,
+    "DATA": 208,
+    "KP": 208,
+    "K": 260,
+    "Z": 26,
+    "W": 1,
+    "KB": 10,
+    "M": 42,
+    "N": 52,
+    "NNZ": 197,
+    "G": 1056,
+    "RE": 528
+  },
+  "count": 20,
+  "rows": [
+    {
+      "case": 0,
+      "code_bits": 1352,
+      "rate_bits": 1056,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 1,
+      "code_bits": 1352,
+      "rate_bits": 1056,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 2,
+      "code_bits": 1352,
+      "rate_bits": 1056,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 3,
+      "code_bits": 1352,
+      "rate_bits": 1056,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 4,
+      "code_bits": 1352,
+      "rate_bits": 1056,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 5,
+      "code_bits": 1352,
+      "rate_bits": 1056,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 6,
+      "code_bits": 1352,
+      "rate_bits": 1056,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 7,
+      "code_bits": 1352,
+      "rate_bits": 1056,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 8,
+      "code_bits": 1352,
+      "rate_bits": 1056,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 9,
+      "code_bits": 1352,
+      "rate_bits": 1056,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 10,
+      "code_bits": 1352,
+      "rate_bits": 1056,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 11,
+      "code_bits": 1352,
+      "rate_bits": 1056,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 12,
+      "code_bits": 1352,
+      "rate_bits": 1056,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 13,
+      "code_bits": 1352,
+      "rate_bits": 1056,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 14,
+      "code_bits": 1352,
+      "rate_bits": 1056,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 15,
+      "code_bits": 1352,
+      "rate_bits": 1056,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 16,
+      "code_bits": 1352,
+      "rate_bits": 1056,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 17,
+      "code_bits": 1352,
+      "rate_bits": 1056,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 18,
+      "code_bits": 1352,
+      "rate_bits": 1056,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 19,
+      "code_bits": 1352,
+      "rate_bits": 1056,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    }
+  ],
+  "code_bit_errors": 0,
+  "rate_bit_errors": 0,
+  "code_bits": 27040,
+  "rate_bits": 21120,
+  "source": "official Aerial 5GModel .m",
+  "engine": "8.4.0"
+}

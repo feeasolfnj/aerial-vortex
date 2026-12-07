@@ -1,0 +1,95 @@
+{
+  "profile": {
+    "RB": 50,
+    "MCS": 2,
+    "QM": 2,
+    "RATE10": 1930,
+    "FILTER_IN": 4,
+    "BG": 2,
+    "F": 600,
+    "CARRIER": 3276,
+    "NS": 14,
+    "NR": 2,
+    "NP": 300,
+    "A": 2472,
+    "B": 2488,
+    "TBCRC": 16,
+    "CB": 1,
+    "DATA": 2488,
+    "KP": 2488,
+    "K": 2560,
+    "Z": 256,
+    "W": 8,
+    "KB": 10,
+    "M": 42,
+    "N": 52,
+    "NNZ": 197,
+    "G": 13200,
+    "RE": 6600
+  },
+  "count": 8,
+  "rows": [
+    {
+      "case": 0,
+      "code_bits": 13312,
+      "rate_bits": 13200,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 1,
+      "code_bits": 13312,
+      "rate_bits": 13200,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 2,
+      "code_bits": 13312,
+      "rate_bits": 13200,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 3,
+      "code_bits": 13312,
+      "rate_bits": 13200,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 4,
+      "code_bits": 13312,
+      "rate_bits": 13200,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 5,
+      "code_bits": 13312,
+      "rate_bits": 13200,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 6,
+      "code_bits": 13312,
+      "rate_bits": 13200,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    },
+    {
+      "case": 7,
+      "code_bits": 13312,
+      "rate_bits": 13200,
+      "code_bit_errors": 0,
+      "rate_bit_errors": 0
+    }
+  ],
+  "code_bit_errors": 0,
+  "rate_bit_errors": 0,
+  "code_bits": 106496,
+  "rate_bits": 105600,
+  "source": "official Aerial 5GModel .m",
+  "engine": "8.4.0"
+}
